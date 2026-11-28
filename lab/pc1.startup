@@ -1,0 +1,9 @@
+cp /shared/id_rsa* ~/.ssh
+chmod 700 ~/.ssh
+chmod 644 ~/.ssh/id_rsa.pub
+chmod 600 ~/.ssh/id_rsa
+echo "!!! Write your solution below this line !!!"
+ip address add 192.168.10.10/16 dev eth0
+
+ip route add default via 192.168.1.1
+echo "nameserver 178.16.1.100" >> /etc/resolv.conf

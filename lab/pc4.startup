@@ -1,0 +1,4 @@
+### !!! Write your solution below this line !!! ###
+ip address add 1.8.9.10/24 dev eth0
+
+ip route add default via 1.8.9.1

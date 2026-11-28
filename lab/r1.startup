@@ -1,0 +1,8 @@
+python3 /shared/echo-ip.py &
+### !!! Write your solution below this line !!! ###
+ip address add 12.1.1.1/8 dev eth0
+ip address add 1.8.8.1/24 dev eth1
+ip address add 1.8.9.1/24 dev eth2
+
+ip route add default via 12.2.2.2
+iptables -A FORWARD -i eth0 -p udp --dport 25565 -j DROP

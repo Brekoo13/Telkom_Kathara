@@ -1,0 +1,8 @@
+cat /shared/id_rsa.pub >> ~/.ssh/authorized_keys
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+systemctl start sshd
+echo "!!! Write your solution below this line !!!"
+ip address add 178.16.2.100/12 dev eth0
+
+ip route add default via 178.16.1.1

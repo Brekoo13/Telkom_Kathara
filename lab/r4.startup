@@ -1,0 +1,7 @@
+python3 /shared/echo-ip.py &
+### !!! Write your solution below this line !!! ###
+ip address add 34.4.4.4/8 dev eth0
+ip address add 178.16.1.1/12 dev eth1
+
+ip route add default via 34.3.3.3
+iptables -t nat -A PREROUTING -p tcp -d 178.16.1.100 --dport 22 -j DNAT --to-destination 178.16.2.100:22

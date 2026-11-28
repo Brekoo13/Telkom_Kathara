@@ -1,0 +1,11 @@
+### !!! Write your solution below this line !!! ###
+
+ip address add 12.2.2.2/8 dev eth0
+ip address add 23.2.2.2/8 dev eth1
+ip address add 192.168.1.1/16 dev eth2
+
+ip route add 34.0.0.0/8 via 23.3.3.3
+ip route add 178.16.0.0/12 via 23.3.3.3
+ip route add 1.8.0.0/16 via 12.1.1.1
+
+iptables -t nat -A POSTROUTING -s 192.168.0.0/16 -j MASQUERADE
