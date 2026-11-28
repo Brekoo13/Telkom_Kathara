@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+
+<html  dir="ltr" lang="hu" xml:lang="hu">
+<head>
+    <title>Kathará gyakorló ZH | ELTE Moodle</title>
+    <link rel="shortcut icon" href="https://moodle.elte.hu/pluginfile.php/1/theme_boost_union/favicon/64x64/1795460975/favicon_v2%20%281%29.ico" />
+    <style type="text/css">.admin_settingspage_tabs_with_tertiary .dropdown-toggle { font-size: 1.875rem !important; }
+h2:has(+ .admin_settingspage_tabs_with_tertiary) { display: none; }</style><meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="moodle, Kathará gyakorló ZH | ELTE Moodle" />
+<link rel="stylesheet" type="text/css" href="https://moodle.elte.hu/theme/yui_combo.php?rollup/3.18.1/yui-moodlesimple-min.css" /><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="https://moodle.elte.hu/theme/styles.php/boost_union/1795460975_1787942431/all" />
+<script>
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/moodle.elte.hu","apibase":"https:\/\/moodle.elte.hu\/r.php\/api","homeurl":{},"sesskey":"Y8YvGS8GyF","sessiontimeout":"7200","sessiontimeoutwarning":"1200","themerev":"1795460975","slasharguments":1,"theme":"boost_union","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1795460975","admin":"admin","svgicons":true,"usertimezone":"Eur\u00f3pa\/Budapest","language":"hu","courseId":25467,"courseContextId":1008347,"contextid":1119169,"contextInstanceId":650272,"langrev":1795505164,"templaterev":"1795460975","siteId":1,"userId":317391};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/moodle.elte.hu\/lib\/yuilib\/3.18.1\/","comboBase":"https:\/\/moodle.elte.hu\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/moodle.elte.hu\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/moodle.elte.hu\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/moodle.elte.hu\/theme\/yui_combo.php?m\/1795460975\/","combine":true,"comboBase":"https:\/\/moodle.elte.hu\/theme\/yui_combo.php?","ext":false,"root":"m\/1795460975\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-confirm","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-confirm":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-form-shortforms":{"requires":["node","base","selector-css3","moodle-core-event"]},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-question-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-availability_completion-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires":["base","node","event","io","moodle-core_availability-form"]},"moodle-availability_grade-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_group-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_profile-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_attendance-groupfilter":{"requires":["base","node"]},"moodle-mod_customcert-rearrange":{"requires":["dd-delegate","dd-drag"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":["moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodle-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-mod_quiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring-parse"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_quiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_quiz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_quiz-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form","datatype-date-format"]},"moodle-mod_quiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-report_eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate","datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetchlogs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-gradereport_history-userselector":{"requires":["escape","event-delegate","event-key","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"moodle-qbank_editquestion-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-assignfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics","json","event-move","event-resize","transition","querystring-stringify-simple","moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-notification-warning","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]}}},"gallery":{"name":"gallery","base":"https:\/\/moodle.elte.hu\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"https:\/\/moodle.elte.hu\/theme\/yui_combo.php?","ext":false,"root":"gallery\/1795460975\/","patterns":{"gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/moodle.elte.hu\/lib\/javascript.php\/1795460975\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"core_comment","fullpath":"https:\/\/moodle.elte.hu\/lib\/javascript.php\/1795460975\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animation","overlay","escape"]},"core_question_flags":{"name":"core_question_flags","fullpath":"https:\/\/moodle.elte.hu\/lib\/javascript.php\/1795460975\/question\/flags.js","requires":["base","dom","event-delegate","io-base"]},"core_question_engine":{"name":"core_question_engine","fullpath":"https:\/\/moodle.elte.hu\/lib\/javascript.php\/1795460975\/question\/qengine.js","requires":["node","event"]},"mod_quiz":{"name":"mod_quiz","fullpath":"https:\/\/moodle.elte.hu\/lib\/javascript.php\/1795460975\/mod\/quiz\/module.js","requires":["base","dom","event-delegate","event-key","core_question_engine"]}},"logInclude":[],"logExclude":[],"logLevel":null};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+
+<script src="https://chatbubble.elte.gdemit.net/chatbubble.bootstrap.moodle.js"></script>
+
+<div id="elte-chatbubble-wrapper">
+    <sd-chatbubble id="elte-chatbubble"></sd-chatbubble>
+
+    <button
+        type="button"
+        id="elte-chatbubble-close"
+        title="Chat bezárása"
+        aria-label="Chat bezárása"
+    >
+        ×
+    </button>
+</div>
+
+<style>
+/* Moodle saját jobb alsó kérdőjelének elrejtése */
+body.theme_boost-union-footerbuttonall.jsenabled button.btn-footer-popover {
+    display: none !important;
+}
+
+/* Chat bezáró X */
+#elte-chatbubble-close {
+    position: fixed;
+    right: 18px;
+    bottom: 78px;
+
+    width: 28px;
+    height: 28px;
+
+    border: 0;
+    border-radius: 50%;
+
+    background: #ffffff;
+    color: #333333;
+
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 26px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    z-index: 999999;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.20);
+
+    transition:
+        background 0.15s ease,
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+#elte-chatbubble-close:hover {
+    background: #f1f1f1;
+    transform: scale(1.08);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.28);
+}
+
+/* Ha bezárták, mindkettő eltűnik */
+#elte-chatbubble-wrapper.chatbubble-hidden sd-chatbubble,
+#elte-chatbubble-wrapper.chatbubble-hidden #elte-chatbubble-close {
+    display: none !important;
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    const wrapper = document.getElementById('elte-chatbubble-wrapper');
+    const closeButton = document.getElementById('elte-chatbubble-close');
+
+    if (!wrapper || !closeButton) {
+        return;
+    }
+
+    /*
+     * A Moodle sesskey általában minden új login sessionnél új.
+     * Így a chat csak az aktuális belépés idejére lesz bezárva.
+     */
+    let sesskey = 'unknown';
+
+    if (
+        typeof M !== 'undefined' &&
+        M.cfg &&
+        M.cfg.sesskey
+    ) {
+        sesskey = M.cfg.sesskey;
+    }
+
+    const storageKey = 'elte_chatbubble_closed_' + sesskey;
+
+    /*
+     * Ha ebben a Moodle sessionben már bezárták,
+     * induláskor se jelenjen meg.
+     */
+    if (localStorage.getItem(storageKey) === '1') {
+        wrapper.classList.add('chatbubble-hidden');
+    }
+
+    /*
+     * Bezárás
+     */
+    closeButton.addEventListener('click', function () {
+
+        wrapper.classList.add('chatbubble-hidden');
+
+        localStorage.setItem(storageKey, '1');
+    });
+
+});
+</script>
+<script>
+(function () {
+  function fixInitials(el) {
+    var name = el.getAttribute("title") ||
+               el.getAttribute("aria-label") || "";
+
+    // A név végéről eltávolítja a zárójeles azonosítót.
+    name = name.replace(/\s*\([^()]*\)\s*$/, "").trim();
+    if (!name) return;
+
+    var words = name.split(/\s+/);
+    var initials = Array.from(words[0])[0];
+
+    if (words.length > 1) {
+      initials += Array.from(words[words.length - 1])[0];
+    }
+
+    initials = initials.toLocaleUpperCase("hu-HU");
+    if (el.textContent !== initials) {
+      el.textContent = initials;
+    }
+  }
+
+  function scan(root) {
+    if (root.nodeType !== 1) return;
+    if (root.matches(".userinitials")) fixInitials(root);
+    root.querySelectorAll(".userinitials").forEach(fixInitials);
+  }
+
+  function start() {
+    scan(document.body);
+
+    // A később betöltődő monogramokat is javítja.
+    new MutationObserver(function (changes) {
+      changes.forEach(function (change) {
+        if (change.target.matches &&
+            change.target.matches(".userinitials")) {
+          fixInitials(change.target);
+        }
+        change.addedNodes.forEach(scan);
+      });
+    }).observe(document.body, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["title", "aria-label"]
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start, { once: true });
+  } else {
+    start();
+  }
+})();
+</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body  id="page-mod-quiz-attempt" class="format-topics limitedwidth  path-mod path-mod-quiz safari dir-ltr lang-hu yui-skin-sam yui3-skin-sam moodle-elte-hu pagelayout-incourse course-25467 context-1119169 cmid-650272 cm-type-quiz category-165661932 theme uses-drawers hascourseindexcmicons hascourseindexcplicon theme_boost-union-footerbuttonall">
+<div class="toast-wrapper mx-auto py-0 fixed-top" role="status" aria-live="polite"></div>
+<div id="page-wrapper" class="d-print-block">
+
+    <div>
+    <a class="visually-hidden-focusable" href="#maincontent">Tovább a fő tartalomhoz</a>
+</div><script src="https://moodle.elte.hu/lib/javascript.php/1795460975/lib/polyfills/polyfill.js"></script>
+<script src="https://moodle.elte.hu/theme/yui_combo.php?rollup/3.18.1/yui-moodlesimple-min.js"></script><script src="https://moodle.elte.hu/lib/javascript.php/1795460975/lib/javascript-static.js"></script>
+<script>
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+
+<script>
+setTimeout(() => {
+  let aioa_script_tag = document.createElement("script");
+  aioa_script_tag.src = "https://eu.skynettechnologies.com/accessibility/js/all-in-one-accessibility-js-widget-minify.js?colorcode=#012850&token=null&position=bottom_left";
+  aioa_script_tag.id = "aioa-adawidget";
+  aioa_script_tag.defer = "true";
+  document.getElementsByTagName("body")[0].appendChild(aioa_script_tag);
+
+  // Figyeljük, mikor jelenik meg a trigger gomb
+  const observer = new MutationObserver(() => {
+    const trigger = document.getElementById('aioa-trigger-button');
+    if (trigger && !document.getElementById('my-close-aioa-btn')) {
+
+      // Ha korábban már bezárta a felhasználó, ne is jelenjen meg
+      if (localStorage.getItem('aioa_hidden') === 'true') {
+        trigger.style.display = 'none';
+        return;
+      }
+
+      // Saját kis "x" gomb a trigger jobb felső sarkára pozicionálva
+      const closeBtn = document.createElement('div');
+      closeBtn.id = 'my-close-aioa-btn';
+      closeBtn.innerText = '✕';
+      closeBtn.title = 'Akadálymentesítési widget elrejtése';
+      closeBtn.style.cssText = `
+        position: fixed;
+        bottom: 78px;
+        left: 8px;
+        width: 18px;
+        height: 18px;
+        background: #333;
+        color: #fff;
+        border-radius: 50%;
+        font-size: 11px;
+        text-align: center;
+        line-height: 18px;
+        cursor: pointer;
+        z-index: 2147483647;
+      `;
+      closeBtn.onclick = (e) => {
+        e.stopPropagation();
+        trigger.style.display = 'none';
+        closeBtn.style.display = 'none';
+        localStorage.setItem('aioa_hidden', 'true');
+      };
+      document.body.appendChild(closeBtn);
+      observer.disconnect();
+    }
+  });
+  observer.observe(document.body, { childList: true, subtree: true });
+
+}, 3000);
+</script>
+
+    
+    <nav class="navbar fixed-top bg-primary navbar-expand " data-bs-theme="dark" aria-label="Portálnavigáció">
+        <div class="container-fluid">
+            <button class="navbar-toggler aabtn d-block d-md-none px-1 my-1 border-0" data-toggler="drawers" data-action="toggle" data-target="theme_boost-drawers-primary">
+                <span class="navbar-toggler-icon"></span>
+                <span class="visually-hidden">Oldalpanel</span>
+            </button>
+    
+            <a href="https://moodle.elte.hu/" class="navbar-brand align-items-center m-0 me-4 p-0 aabtn   d-none d-md-flex  ">
+    
+                    <img src="https://moodle.elte.hu/pluginfile.php/1/theme_boost_union/logocompact/300x300/1795460975/elte_hosszukas_logo_rgb_feher%20%281%29.png" class="logo me-1" alt="ELTE Moodle">
+            </a>
+                <div class="primary-navigation">
+                    <nav class="moremenu navigation">
+                        <ul id="moremenu-6b0b1ff54621d-navbar-nav" role="menubar" class="nav more-nav navbar-nav" data-bs-theme="light">
+                                        <li data-key="home" class="nav-item " role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="nav-link   "
+                                                        href="https://moodle.elte.hu/"
+                                                        
+                                                        
+                                                        
+                                                        data-disableactive="true"
+                                                        tabindex="-1"
+                                                    >
+                                                        Kezdőoldal
+                                                    </a>
+                                        </li>
+                                        <li data-key="mycourses" class="nav-item " role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="nav-link   "
+                                                        href="https://moodle.elte.hu/my/courses.php"
+                                                        
+                                                        
+                                                        
+                                                        data-disableactive="true"
+                                                        tabindex="-1"
+                                                    >
+                                                        Kurzusaim
+                                                    </a>
+                                        </li>
+                                        <li data-key="" class="nav-item " role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="nav-link   "
+                                                        href="mailto:elearning@oktig.elte.hu"
+                                                        title="ELTE e-learning ügyfélszolgálat"
+                                                        
+                                                        
+                                                        data-disableactive="true"
+                                                        tabindex="-1"
+                                                    >
+                                                         Ügyfélszolgálat
+                                                    </a>
+                                        </li>
+                                        <li data-key="" class="nav-item " role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="nav-link   "
+                                                        href="https://moodlemooc.elte.hu"
+                                                        title="Moodle MOOC"
+                                                        
+                                                        
+                                                        data-disableactive="true"
+                                                        tabindex="-1"
+                                                    >
+                                                         Moodle MOOC
+                                                    </a>
+                                        </li>
+                                <li role="none" class="nav-item dropdown dropdownmoremenu d-none" data-region="morebutton">
+                                    <a class="dropdown-toggle nav-link " href="#" id="moremenu-dropdown-6b0b1ff54621d" role="menuitem" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" tabindex="-1">
+                                        Tovább
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-menu-start" data-region="moredropdown" aria-labelledby="moremenu-dropdown-6b0b1ff54621d" role="menu">
+                                    </ul>
+                                </li>
+                        </ul>
+                    </nav>
+                </div>
+    
+    
+            <div id="usernavigation" class="navbar-nav ms-auto h-100">
+                <div class="popover-region collapsed popover-region-notifications"
+    id="nav-notification-popover-container" data-userid="317391"
+    data-region="popover-region">
+    <div class="popover-region-toggle nav-link icon-no-margin"
+        data-region="popover-region-toggle"
+        aria-controls="popover-region-container-6b0b1ff54919d6b0b1ff53e67b5"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-label="  Értesítésablak megjelenítése 9 új értesítéssel  "
+        title="  Értesítésablak megjelenítése 9 új értesítéssel  "
+        tabindex="0"
+        role="button">
+                <i class="icon fa fa-bell fa-fw " aria-hidden="true" ></i>
+        <div
+            class="count-container "
+            data-region="count-container"
+            aria-hidden=true
+        >
+            9
+        </div>
+
+    </div>
+    <div         aria-modal="true"
+        tabindex="-1"
+
+        id="popover-region-container-6b0b1ff54919d6b0b1ff53e67b5"
+        class="popover-region-container"
+        data-region="popover-region-container"
+        aria-hidden="true"
+        aria-label="Értesítésablak"
+        role="dialog">
+        <div class="popover-region-header-container">
+            <h3 class="popover-region-header-text" data-region="popover-region-header-text">Értesítések</h3>
+            <div class="popover-region-header-actions" data-region="popover-region-header-actions">        <a class="mark-all-read-button btn btn-sm btn-link m-0 py-0 icon-no-margin"
+           href="#"
+           title="Összes megjelölése olvasottként"
+           data-action="mark-all-read"
+           role="button"
+           aria-label="Összes megjelölése olvasottként">
+            <span class="normal-icon"><i class="icon fa fa-check fa-fw " aria-hidden="true" ></i></span>
+            <span class="loading-icon icon-no-margin"><i class="icon fa fa-spinner fa-spin fa-fw "  title="Betöltés" role="img" aria-label="Betöltés"></i></span>
+            <span aria-live="polite" class="visually-hidden" data-region="notification-read-feedback"></span>
+        </a>
+            <a href="https://moodle.elte.hu/message/notificationpreferences.php"
+               title="Értesítés beállításai"
+               aria-label="Értesítés beállításai"
+               class="btn btn-sm btn-link m-0 py-0 icon-no-margin" >
+                <i class="icon fa fa-gear fa-fw " aria-hidden="true" ></i></a>
+        <button type="button" class="btn btn-sm btn-link m-0 py-0 icon-no-margin" aria-label="Bezárás" title="Bezárás" data-action="close-notification-popover">
+            <i class="icon fa fa-xmark fa-fw " aria-hidden="true" ></i>
+        </button>
+</div>
+        </div>
+        <div class="popover-region-content-container" data-region="popover-region-content-container">
+            <div class="popover-region-content" data-region="popover-region-content">
+                        <div class="all-notifications"
+            data-region="all-notifications"
+            role="log"
+            aria-busy="false"
+            aria-atomic="false"
+            aria-relevant="additions"></div>
+        <div class="empty-message" tabindex="0" data-region="empty-message">Nincs értesítés</div>
+
+            </div>
+            <span class="loading-icon icon-no-margin"><i class="icon fa fa-spinner fa-spin fa-fw "  title="Betöltés" role="img" aria-label="Betöltés"></i></span>
+        </div>
+                <a class="see-all-link"
+                    href="https://moodle.elte.hu/message/output/popup/notifications.php">
+                    <div class="popover-region-footer-container">
+                        <div class="popover-region-seeall-text">Az összes megtekintése</div>
+                    </div>
+                </a>
+    </div>
+</div>
+                <div class="d-flex align-items-stretch usermenu-container" data-region="usermenu">
+                        <div class="usermenu">
+                                <div class="dropdown show">
+                                    <a href="#" role="button" id="user-menu-toggle" data-bs-toggle="dropdown" aria-label="Felhasználói menü"
+                                       aria-haspopup="true" aria-controls="user-action-menu" class="btn dropdown-toggle">
+                                        <span class="userbutton">
+                                            <span class="avatars">
+                                                    <span class="avatar current">
+                                                        <span class="userinitials size-35" title="Brekovszki Márk (DJVYF6)" aria-label="Brekovszki Márk (DJVYF6)" role="img">B(</span>
+                                                    </span>
+                                            </span>
+                                        </span>
+                                    </a>
+                                    <div id="user-action-menu" class="dropdown-menu dropdown-menu-end" data-bs-theme="light">
+                                        <div id="usermenu-carousel" class="carousel slide" data-touch="false" data-interval="false" data-keyboard="false">
+                                            <div class="carousel-inner">
+                                                <div id="carousel-item-main" class="carousel-item active" role="menu" tabindex="-1" aria-label="Felhasználó">
+                                                        <div class="loggedinas">
+                                                            <small>Bejelentkezve:</small><br />
+                                                            <strong>Brekovszki Márk (DJVYF6)</strong>
+                                                        </div>
+                                                        <div class="dropdown-divider"></div>
+                                                            <a href="https://moodle.elte.hu/user/profile.php" class="dropdown-item " role="menuitem" tabindex="-1"  >
+                                                                    
+                                                                Profil
+                                                            </a>
+                                                        
+                                                            <a href="https://moodle.elte.hu/grade/report/overview/index.php" class="dropdown-item " role="menuitem" tabindex="-1"  >
+                                                                    
+                                                                Értékelések
+                                                            </a>
+                                                        
+                                                            <a href="https://moodle.elte.hu/calendar/view.php?view=month" class="dropdown-item " role="menuitem" tabindex="-1"  >
+                                                                    
+                                                                Naptár
+                                                            </a>
+                                                        
+                                                            <a href="https://moodle.elte.hu/reportbuilder/index.php" class="dropdown-item " role="menuitem" tabindex="-1"  >
+                                                                    
+                                                                Jelentések
+                                                            </a>
+                                                        
+                                                            <a href="https://moodle.elte.hu/local/odznaka/competency.php" class="dropdown-item " role="menuitem" tabindex="-1"  >
+                                                                    
+                                                                DoTS Kompetenciák
+                                                            </a>
+                                                        
+                                                        <div class="dropdown-divider"></div>
+                                                            <a href="https://moodle.elte.hu/user/preferences.php" class="dropdown-item " role="menuitem" tabindex="-1"  >
+                                                                    
+                                                                Beállítások
+                                                            </a>
+                                                        
+                                                            <a href="#" class="carousel-navigation-link dropdown-item " role="menuitem" tabindex="-1" data-carousel-target-id="carousel-item-6b0b1ff546454" 
+                                                            >
+                                                                    
+                                                                Nyelv / Language
+                                                            </a>
+                                                        <div class="dropdown-divider"></div>
+                                                            <a href="https://moodle.elte.hu/login/logout.php?sesskey=Y8YvGS8GyF" class="dropdown-item " role="menuitem" tabindex="-1"  >
+                                                                    
+                                                                Kilépés
+                                                            </a>
+                                                        
+                                                </div>
+                                                    <div id="carousel-item-6b0b1ff546454" role="menu" class="carousel-item submenu" tabindex="-1" aria-label="Nyelv /  Language">
+                                                        <div class="d-flex flex-column h-100">
+                                                            <div class="header">
+                                                                <button type="button" class="btn btn-icon carousel-navigation-link text-decoration-none text-body" data-carousel-target-id="carousel-item-main" aria-label="Vissza a felhasználói menühöz">
+                                                                    <span class="dir-rtl-hide"><img class="icon " alt="" aria-hidden="true" src="https://moodle.elte.hu/theme/image.php/boost_union/core/1795460975/i/arrow-left" /></span>
+                                                                    <span class="dir-ltr-hide"><img class="icon " alt="" aria-hidden="true" src="https://moodle.elte.hu/theme/image.php/boost_union/core/1795460975/i/arrow-right" /></span>
+                                                                </button>
+                                                                <span class="ps-2" id="carousel-item-title-6b0b1ff546454">Nyelv /  Language</span>
+                                                            </div>
+                                                            <div class="dropdown-divider"></div>
+                                                            <div class="items h-100 overflow-auto" role="menu" aria-labelledby="carousel-item-title-6b0b1ff546454">
+                                                                
+                                                                            <a href="https://moodle.elte.hu/mod/quiz/attempt.php?attempt=2985335&amp;cmid=650272&amp;lang=en" class="dropdown-item  ps-5" role="menuitem" tabindex="-1" 
+                                                                                lang="en"   
+                                                                                >
+                                                                                English ‎(en)‎
+                                                                            </a>
+                                                                        
+                                                                
+                                                                            <a href="#" class="dropdown-item  ps-5" role="menuitem" tabindex="-1" aria-current="true"
+                                                                                
+                                                                                >
+                                                                                magyar ‎(hu)‎
+                                                                            </a>
+                                                                        
+                                                                
+                                                                        <div class="dropdown-divider"></div>
+                                                                
+                                                                            <a href="https://moodle.elte.hu/user/language.php" class="dropdown-item  ps-5" role="menuitem" tabindex="-1" 
+                                                                                
+                                                                                >
+                                                                                Alapértelmezett nyelv
+                                                                            </a>
+                                                                        
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                        </div>
+                </div>
+                
+    
+            </div>
+        </div>
+    </nav>
+    
+<div  class="drawer   drawer-left  drawer-primary d-print-none not-initialized" data-region="fixed-drawer" id="theme_boost-drawers-primary" data-preference="" data-state="show-drawer-primary" data-forceopen="0" data-close-on-resize="1">
+    <div class="drawerheader">
+        <button
+            class="btn btn-icon drawertoggle hidden"
+            data-toggler="drawers"
+            data-action="closedrawer"
+            data-target="theme_boost-drawers-primary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="right"
+            title="Fiók bezárása"
+            aria-label="Fiók bezárása"
+        >
+            <i class="icon fa fa-xmark fa-fw " aria-hidden="true" ></i>
+        </button>
+                <a
+            href="https://moodle.elte.hu/"
+            title="ELTE Moodle"
+            data-region="site-home-link"
+            class="aabtn text-reset d-flex align-items-center h-100"
+        >
+                <img src="https://moodle.elte.hu/pluginfile.php/1/theme_boost_union/logocompact/300x300/1795460975/elte_hosszukas_logo_rgb_feher%20%281%29.png" class="logo" alt="ELTE Moodle">
+        </a>
+
+        <div class="drawerheadercontent hidden">
+            
+        </div>
+    </div>
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                <div class="list-group">
+                <a href="https://moodle.elte.hu/"  class=" list-group-item list-group-item-action  "  >
+                    Kezdőoldal
+                </a>
+                <a href="https://moodle.elte.hu/my/courses.php"  class=" list-group-item list-group-item-action  "  >
+                    Kurzusaim
+                </a>
+                <a href="mailto:elearning@oktig.elte.hu"  class=" list-group-item list-group-item-action  "  >
+                     Ügyfélszolgálat
+                </a>
+                <a href="https://moodlemooc.elte.hu"  class=" list-group-item list-group-item-action  "  >
+                     Moodle MOOC
+                </a>
+        </div>
+
+    </div>
+</div>
+        <div  class="drawer drawer-left  d-print-none not-initialized" data-region="fixed-drawer" id="theme_boost-drawers-courseindex" data-preference="drawer-open-index" data-state="show-drawer-left" data-forceopen="0" data-close-on-resize="0">
+    <div class="drawerheader">
+        <button
+            class="btn btn-icon drawertoggle hidden"
+            data-toggler="drawers"
+            data-action="closedrawer"
+            data-target="theme_boost-drawers-courseindex"
+            data-bs-toggle="tooltip"
+            data-bs-placement="right"
+            title="Kurzusmutató  bezárása"
+            aria-label="Kurzusmutató  bezárása"
+        >
+            <i class="icon fa fa-xmark fa-fw " aria-hidden="true" ></i>
+        </button>
+        
+        <div class="drawerheadercontent hidden">
+                            <div id="courseindexdrawercontrols" class="dropdown">
+                    <button class="btn btn-icon mx-2"
+                            id="courseindexdrawercontrolsmenubutton"
+                            type="button"
+                            data-bs-toggle="dropdown"
+                            aria-haspopup="true"
+                            aria-expanded="false"
+                            title="Kurzusindex opciók"
+                            aria-label="Kurzusindex opciók"
+                            aria-controls="courseindexdrawercontrolsmenu">
+                        <i class="icon fa fa-ellipsis-v fa-fw m-0" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown-menu dropdown-menu-end" role="menu" id="courseindexdrawercontrolsmenu" aria-labelledby="courseindexdrawercontrolsmenubutton">
+                        <a class="dropdown-item"
+                           href="#"
+                           data-action="expandallcourseindexsections"
+                           role="menuitem"
+                        >
+                            <i class="icon fa fa-angles-down fa-fw " aria-hidden="true" ></i>
+                            Az összes kibontása
+                        </a>
+                        <a class="dropdown-item"
+                           href="#"
+                           data-action="collapseallcourseindexsections"
+                           role="menuitem"
+                        >
+                            <span class="dir-rtl-hide"><i class="icon fa fa-angles-right fa-fw " aria-hidden="true" ></i></span>
+                            <span class="dir-ltr-hide"><i class="icon fa fa-angles-left fa-fw " aria-hidden="true" ></i></span>
+                            Az összes becsukása
+                        </a>
+                    </div>
+                </div>
+
+        </div>
+    </div>
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                        <nav id="courseindex" class="courseindex">
+    <div id="courseindex-content">
+        <div data-region="loading-placeholder-content" aria-hidden="true" id="course-index-placeholder">
+            <ul class="placeholders list-unstyled px-5">
+                <li>
+                    <div class="col-md-6 p-0 d-flex align-items-center">
+                        <div class="bg-pulse-grey rounded-circle me-2"></div>
+                        <div class="bg-pulse-grey w-100"></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="col-md-6 p-0 d-flex align-items-center">
+                        <div class="bg-pulse-grey rounded-circle me-2"></div>
+                        <div class="bg-pulse-grey w-100"></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="col-md-6 p-0 d-flex align-items-center">
+                        <div class="bg-pulse-grey rounded-circle me-2"></div>
+                        <div class="bg-pulse-grey w-100"></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="col-md-6 p-0 d-flex align-items-center">
+                        <div class="bg-pulse-grey rounded-circle me-2"></div>
+                        <div class="bg-pulse-grey w-100"></div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    </div>
+</div>
+        <div  class="drawer drawer-right show d-print-none not-initialized" data-region="fixed-drawer" id="theme_boost-drawers-blocks" data-preference="drawer-open-block" data-state="show-drawer-right" data-forceopen="1" data-close-on-resize="1">
+    <div class="drawerheader">
+        <button
+            class="btn btn-icon drawertoggle hidden"
+            data-toggler="drawers"
+            data-action="closedrawer"
+            data-target="theme_boost-drawers-blocks"
+            data-bs-toggle="tooltip"
+            data-bs-placement="left"
+            title="Blokkfiók bezárása"
+            aria-label="Blokkfiók bezárása"
+        >
+            <i class="icon fa fa-xmark fa-fw " aria-hidden="true" ></i>
+        </button>
+        
+        <div class="drawerheadercontent hidden">
+            
+        </div>
+    </div>
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                        <div class="d-print-none">
+                    
+                    <aside id="block-region-side-pre" class="block-region" data-blockregion="side-pre" data-droptarget="1" aria-labelledby="side-pre-block-region-heading"><h2 class="visually-hidden" id="side-pre-block-region-heading">Blokkok</h2><a href="#sb-1" class="visually-hidden-focusable">Tesztnavigáció kihagyása</a>
+
+<section id="mod_quiz_navblock"
+     class=" block block_fake block_with_controls card mb-3"
+     role="navigation"
+     data-block="_fake"
+     data-instance-id="fakeid-6b0b1ff53f3c3"
+          aria-labelledby="instance-fakeid-6b0b1ff53f3c3-header"
+     >
+
+    <div class="card-body p-3">
+
+        <div class="d-flex">
+                <h3 id="instance-fakeid-6b0b1ff53f3c3-header" class="h5 card-title">Tesztnavigáció</h3>
+
+                <div class="block-controls header ms-auto">
+                    
+                </div>
+        </div>
+
+        <div class="card-text content mt-3">
+            <div id="quiznojswarning">Vigyázat: a hivatkozásokkal nem menti el válaszait. Használja az oldal alján lévő Következő gombot.</div><div class="qn_buttons clearfix multipages"><a class="qnbutton notyetanswered free btn thispage" id="quiznavbutton1" title="1 kérdés - Még nincs rá válasz" data-quiz-page="0" href="#question-3142170-1"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide"></span>1.<span class="accesshide"> Ezen az oldalon <span class="flagstate"></span></span></a><a class="qnbutton notyetanswered free btn thispage" id="quiznavbutton2" title="2 kérdés - Még nincs rá válasz" data-quiz-page="0" href="#question-3142170-2"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide"></span>2.<span class="accesshide"> Ezen az oldalon <span class="flagstate"></span></span></a></div><div class="othernav"><div class="autosave_info" hidden="hidden">Utoljára mentve: -</div><a class="endtestlink aalink" href="https://moodle.elte.hu/mod/quiz/summary.php?attempt=2985335&amp;cmid=650272">Próbálkozás vége ...</a></div>
+            <div class="footer"></div>
+            
+        </div>
+
+    </div>
+
+</section>
+
+  <span id="sb-1"></span></aside>
+                </div>
+
+    </div>
+</div>
+
+
+    <div id="page" data-region="mainpage" data-usertour="scroller" class="drawers  show-drawer-right drag-container">
+
+
+
+        <div class="main-inner-wrapper main-inner-outside-none main-inner-outside-nextmaincontent">
+
+        <div id="topofscroll" class="main-inner">
+            <div class="drawer-toggles d-flex">
+                    <div class="drawer-toggler drawer-left-toggle open-nav d-print-none">
+                        <button
+                            class="btn icon-no-margin"
+                            data-toggler="drawers"
+                            data-action="toggle"
+                            data-target="theme_boost-drawers-courseindex"
+                            data-bs-toggle="tooltip"
+                            data-bs-placement="right"
+                            title="Kurzusmutató megnyitása"
+                        >
+                            <span class="visually-hidden">Kurzusmutató megnyitása</span>
+                            <i class="icon fa fa-list fa-fw " aria-hidden="true" ></i>
+                        </button>
+                    </div>
+                    <div class="drawer-toggler drawer-right-toggle ms-auto d-print-none">
+                        <button
+                            class="btn icon-no-margin"
+                            data-toggler="drawers"
+                            data-action="toggle"
+                            data-target="theme_boost-drawers-blocks"
+                            data-bs-toggle="tooltip"
+                            data-bs-placement="right"
+                            title="Blokkfiók nyitása"
+                        >
+                            <span class="visually-hidden">Blokkfiók nyitása</span>
+                            <span class="dir-rtl-hide"><i class="icon fa fa-chevron-left fa-fw " aria-hidden="true" ></i></span>
+                            <span class="dir-ltr-hide"><i class="icon fa fa-chevron-right fa-fw " aria-hidden="true" ></i></span>
+                        </button>
+                    </div>
+            </div>
+            
+            
+            <header id="page-header" class="header-maxwidth d-print-none">
+    <div class="w-100">
+        <div class="d-flex flex-wrap">
+            <div id="page-navbar">
+                <nav aria-label="Navigálási útvonal">
+    <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="https://moodle.elte.hu/course/view.php?id=25467"
+                        
+                        title="2026/27/1 XK85DZ-IP-18TKHG - Telekommunikációs hálózatok Gy"
+                        
+                    >
+                        2026/27/1 XK85DZ-IP-18TKHG - Telekommunikációs hálózatok Gy
+                    </a>
+                </li>
+        
+                <li class="breadcrumb-item">
+                    <a href="https://moodle.elte.hu/course/section.php?id=234514"
+                        
+                        
+                        data-section-name-for="234514" 
+                    >
+                        Minta ZH (Kathará)
+                    </a>
+                </li>
+        
+                <li class="breadcrumb-item">
+                    <span >
+                        Kathará gyakorló ZH
+                    </span>
+                </li>
+        </ol>
+</nav>
+            </div>
+            <div class="ms-auto d-flex">
+                
+            </div>
+            <div id="course-header">
+                
+            </div>
+        </div>
+                <div class="d-flex align-items-center">
+                    <div class="me-auto d-flex flex-column">
+                        <div>
+                            <div class="page-context-header d-flex flex-wrap align-items-center mb-2">
+    <div class="page-header-image">
+        <div class="assessment activityiconcontainer me-2 modicon_quiz"><img class="icon activityicon " aria-hidden="true" src="https://moodle.elte.hu/theme/image.php/boost_union/quiz/1795460975/monologo?filtericon=1" alt="" /></div>
+    </div>
+    <div class="page-header-headings">
+        <h1 class="h2 mb-0">Kathará gyakorló ZH</h1>
+    </div>
+</div>
+                        </div>
+                        <div>
+                        </div>
+                    </div>
+                    <div class="header-actions-container ms-auto" data-region="header-actions-container">
+                    </div>
+                </div>
+    </div>
+</header>
+            
+            <span class="notifications" id="user-notifications"></span>
+            <div id="page-content" class="pb-3 d-print-block">
+                <div id="region-main-box">
+                    <div id="region-main">
+
+                        
+                            <span id="maincontent"></span>
+                            <div class="activity-header" data-for="page-activity-header"></div>
+                        
+                        <div role="main"><div class="tertiary-navigation"><div class="row"><div class="navitem"><a class="btn btn-secondary" href="https://moodle.elte.hu/mod/quiz/view.php?id=650272">Vissza</a></div></div></div><div id="quiz-timer-wrapper" class="mb-2">
+    <div id="quiz-timer" class="quiz-timer-inner py-1 px-2 ms-auto" role="timer" aria-atomic="true" aria-relevant="text">
+        Hátralévő idő
+        <span id="quiz-time-left"></span>
+    </div>
+    <button type="button" class="btn btn-secondary btn-small ms-1" id="toggle-timer" aria-controls="quiz-timer" aria-describedby="quiz-timer">
+        Elrejtés
+    </button>
+</div><form action="https://moodle.elte.hu/mod/quiz/processattempt.php?cmid=650272" method="post" enctype="multipart/form-data" accept-charset="utf-8" id="responseform"><div><div id="question-3142170-1" class="que multianswer deferredfeedback notyetanswered"><div class="info"><h3 class="no"><span class="qno">1</span> kérdés</h3><div class="state">Még nincs rá válasz</div><div class="grade">Nincs értékelve</div><div class="questionflag editable"><input type="hidden" name="q3142170:1_:flagged" value="0" /><input type="hidden" value="qaid=44208876&amp;qubaid=3142170&amp;qid=48508373&amp;slot=1&amp;checksum=0a66cd992a1761ab5e94861c2abe61cf&amp;sesskey=Y8YvGS8GyF&amp;newstate=" class="questionflagpostdata" /><input type="checkbox" id="q3142170:1_:flaggedcheckbox" name="q3142170:1_:flagged" value="1" /><label id="q3142170:1_:flaggedlabel" for="q3142170:1_:flaggedcheckbox"><img src="https://moodle.elte.hu/theme/image.php/boost_union/core/1795460975/i/unflagged" alt="" class="questionflagimage" id="q3142170:1_:flaggedimg" /><span>A kérdés megjelölése </span></label>
+</div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Kérdés szövege</h4><input type="hidden" name="q3142170:1_:sequencecheck" value="1" /><h3>Hálózati topológia</h3>
+<p>A cél az alábbi hálózat felkonfigurálása. Az ábrán látható IP-címek és címtartományok nincsenek előre beállítva, ezek beállítása a feladat része.</p>
+<p>A hálózatban <code>sw#</code> névvel a switchek, <code>r#</code> névvel a routerek vannak jelölve.</p>
+<p><img class="img-fluid" style="max-width: 100%;" src="https://moodle.elte.hu/pluginfile.php/1119167/question/questiontext/3142170/1/48508373/topologia_minta_01.png" alt="A hálózat topológiája"></p>
+<h3>Feladatsor</h3>
+<p>A feladatok bármilyen sorrendben megoldhatók, de érdemes az alábbi sorrendet követni:</p>
+<ol>
+<li>Állítsd be a pc3-on és a pc4-en a megfelelő IP-címet a megfelelő interfészen, a topológia alapján.</li>
+<li>Állítsd be az összes routeren a megfelelő IP-címeket a megfelelő interfészeken, a topológia alapján.</li>
+<li>Állítsd be az r4-en a DHCP szervert a 172.23.200.0/24-es hálózat számára:
+<ul>
+<li>az eth0 interfészen szolgáljon ki,</li>
+<li>a 172.23.200.101 - 172.23.200.102 címeket ossza ki,</li>
+<li>a hálózati maszk (subnet-mask) 255.255.255.0 legyen,</li>
+<li>az alapértelmezett átjáró (routers) a 172.23.200.1 legyen,</li>
+<li>a bérleti idő (valid-lifetime) 1800, a maximális bérleti idő (max-valid-lifetime) 3600 másodperc legyen,</li>
+<li>a DNS szerver (domain-name-servers) beállítása opcionális, most nem kell beállítani.</li>
+</ul>
+Indítsd el a DHCP szervert, majd a pc1-en és a pc2-n kérj IP-címet DHCP-vel. A tesztelő azt is ellenőrzi, hogy a pc-k a helyes beállításokat kapták-e meg.<br><em>Fontos:</em> a DHCP szerver csak akkor tud címet kiosztani, ha az r4 eth0 interfészén már be van állítva az IP-cím; ha ezt a szerver indítása után állítottad be, indítsd újra a szervert. A konfigurációs fájl módosítása után is újra kell indítani a szervert, majd a pc-ken új címet kérni (<code>dhclient -r</code>, majd <code>dhclient</code>).<br><em>Tesztelés:</em> a pc1 és a pc2 a 172.23.200.101 és a 172.23.200.102 címek egyikét kapja, az alapértelmezett útvonaluk a 172.23.200.1 (<code>ip -br addr</code>, <code>ip route</code>, <code>cat /var/lib/dhcp/dhclient.leases</code>).</li>
+<li>Állítsd be a pc3-on és a pc4-en az alapértelmezett útvonalat a saját routerükhöz.</li>
+<li>Minden routeren vegyél fel külön routing-bejegyzést mindegyik hálózathoz (172.23.200.0/24, 172.23.110.0/24, 172.23.49.0/24, 64.122.52.0/24, 98.208.131.0/24, 218.112.156.0/24), kivéve azokat, amelyekhez a router közvetlenül csatlakozik. A routereken az alapértelmezett útvonal nem helyettesíti a hálózatonkénti bejegyzéseket.</li>
+<li>Az r2 routeren tiltsd le a 172.23.200.0/24-es hálózatból érkező echo-reply csomagokat úgy, hogy a hálózatban használt minden IP-címhez (a DHCP-vel kiosztható két címhez és az r4 router ebben a hálózatban lévő címéhez) külön szabályt veszel fel.<br><em>Tesztelés:</em> a 172.23.200.0/24-es hálózatból a ping eléri a pc3-at, a pc3 viszont nem ér el pinggel egyetlen címet sem a 172.23.200.0/24-es hálózatban.</li>
+<li>Kapcsold be a NAT-olást az r4-en a 172.23.200.0/24-es hálózat számára az eth1 interfészen, MASQUERADE segítségével.</li>
+<li>Kapcsold be a NAT-olást az r2-n a 172.23.110.0/24-es hálózat számára az eth1 interfészen, MASQUERADE segítségével.</li>
+<li>A pc3 webszervert futtat a 80-as porton. Állítsd be az r1-en a szükséges port forwardingot úgy, hogy az r1 218.112.156.2-es címére érkező webes (80-as porti) kérések a pc3-hoz kerüljenek, így a webszerver más hálózatokból is elérhető legyen.<br><em>Tesztelés:</em> bármelyik másik eszközön a <code>links 218.112.156.2</code> parancs a „This is a sample public website” oldalt jeleníti meg.</li>
+</ol>
+<h3>Ellenőrzés</h3>
+<p>Töltsd le és csomagold ki a zárthelyi csomagot (<a href="https://moodle.elte.hu/pluginfile.php/1119167/question/questiontext/3142170/1/48508373/zh_minta.zip?time=1795524333755">zh_minta.zip</a>). A Docker Desktopnak futnia kell. A csomag mappájában (ahol a <code>tests.py</code> van) indítsd el a hálózatot:</p>
+<pre>python tests.py start</pre>
+<p>Az eszközökbe egy másik ablakban, a <code>lab</code> mappában lépsz be: <code><a class="autolink" title="Kathara" href="https://moodle.elte.hu/mod/page/view.php?id=553924">kathara</a> connect &lt;eszköz&gt;</code> (Windowson: <code>.\connect.bat &lt;eszköz&gt;</code>). A beállításokat az eszközök termináljában kell kiadnod. Minden parancs és az eszközök állapota automatikusan a <code>lab/shared</code> mappába mentődik: ezt a mappát ne töröld, és a fájljait ne szerkeszd kézzel. Ha újraindítod a hálózatot (<code>python tests.py stop</code>, majd <code>start</code>), a futó beállítások elvesznek, de amit korábban már helyesen beállítottál, az a pontozásban továbbra is számít.</p>
+<p>Az ellenőrzés bármikor, akár többször is, a csomag mappájában:</p>
+<pre>python tests.py check ZF49zydLb93S</pre>
+<p>A <code>ZF49zydLb93S</code> ennek a feladatnak a saját kódja: pontosan másold ki (a kis- és nagybetű számít)! A <code>check</code> rögzíti az eszközök jelenlegi állapotát, értékeli a megoldásodat, és a végén kiírja a kódokat: ezeket írd be lent a mezőkbe. Egy feladatrész kódja attól függ, hány tétele helyes, ezért a végén még egyszer futtasd le, és a legutolsó kódokat írd be. A ZH végén a <code>lab/shared</code> mappát tömörítve (zip) töltsd fel a következő kérdésben.</p>
+<p><strong>Fontos:</strong> a <code>tesztek</code> mappa obfuszkált kódját „fekete dobozként” kell kezelni, a rá alkalmazott kódvisszafejtés („reverse engineering”) csalásnak minősül.</p>
+<h3>Kódok</h3>
+<p>IP-címek (3 pont): <span class="subquestion"><label class="subq accesshide" for="q3142170:1_sub1_answer">Válasz 1 1 kérdés</label><input type="text" name="q3142170:1_sub1_answer" id="q3142170:1_sub1_answer" size="13" class="form-control d-inline mb-1" /></span></p>
+<p>DHCP (2 pont): <span class="subquestion"><label class="subq accesshide" for="q3142170:1_sub2_answer">Válasz 2 1 kérdés</label><input type="text" name="q3142170:1_sub2_answer" id="q3142170:1_sub2_answer" size="13" class="form-control d-inline mb-1" /></span></p>
+<p>Alapértelmezett útvonalak (2 pont): <span class="subquestion"><label class="subq accesshide" for="q3142170:1_sub3_answer">Válasz 3 1 kérdés</label><input type="text" name="q3142170:1_sub3_answer" id="q3142170:1_sub3_answer" size="12" class="form-control d-inline mb-1" /></span></p>
+<p>Statikus útvonalak (6 pont): <span class="subquestion"><label class="subq accesshide" for="q3142170:1_sub4_answer">Válasz 4 1 kérdés</label><input type="text" name="q3142170:1_sub4_answer" id="q3142170:1_sub4_answer" size="12" class="form-control d-inline mb-1" /></span></p>
+<p>Tűzfal (3 pont): <span class="subquestion"><label class="subq accesshide" for="q3142170:1_sub5_answer">Válasz 5 1 kérdés</label><input type="text" name="q3142170:1_sub5_answer" id="q3142170:1_sub5_answer" size="12" class="form-control d-inline mb-1" /></span></p>
+<p>NAT (2 pont): <span class="subquestion"><label class="subq accesshide" for="q3142170:1_sub6_answer">Válasz 6 1 kérdés</label><input type="text" name="q3142170:1_sub6_answer" id="q3142170:1_sub6_answer" size="13" class="form-control d-inline mb-1" /></span></p>
+<p>Port forwarding (2 pont): <span class="subquestion"><label class="subq accesshide" for="q3142170:1_sub7_answer">Válasz 7 1 kérdés</label><input type="text" name="q3142170:1_sub7_answer" id="q3142170:1_sub7_answer" size="13" class="form-control d-inline mb-1" /></span></p></div></div></div><div id="question-3142170-2" class="que essay manualgraded notyetanswered"><div class="info"><h3 class="no"><span class="qno">2</span> kérdés</h3><div class="state">Még nincs rá válasz</div><div class="grade">Nincs értékelve</div><div class="questionflag editable"><input type="hidden" name="q3142170:2_:flagged" value="0" /><input type="hidden" value="qaid=44208877&amp;qubaid=3142170&amp;qid=48484767&amp;slot=2&amp;checksum=0c848bb3f0879c064d694ee381c0cc45&amp;sesskey=Y8YvGS8GyF&amp;newstate=" class="questionflagpostdata" /><input type="checkbox" id="q3142170:2_:flaggedcheckbox" name="q3142170:2_:flagged" value="1" /><label id="q3142170:2_:flaggedlabel" for="q3142170:2_:flaggedcheckbox"><img src="https://moodle.elte.hu/theme/image.php/boost_union/core/1795460975/i/unflagged" alt="" class="questionflagimage" id="q3142170:2_:flaggedimg" /><span>A kérdés megjelölése </span></label>
+</div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Kérdés szövege</h4><input type="hidden" name="q3142170:2_:sequencecheck" value="1" /><div class="qtext"><div class="clearfix"><p>Töltsd fel a <code>lab/shared</code> mappát tömörítve (<code>.zip</code>)! Előtte futtasd le még egyszer a <code>python tests.py check &lt;KÓD&gt;</code> parancsot.</p></div></div><div class="ablock"><div class="answer"></div><div class="attachments"><fieldset><legend class="visually-hidden">Válaszállományok 2 kérdés</legend><div id="filemanager-6b0b1ff54d3b9" class="filemanager w-100 fm-loading">
+    <div class="fp-restrictions mb-1">
+        <span>Állományok maximális mérete: 1 MB, maximális csatolt állomány: 1</span>
+        <span class="dnduploadnotsupported-message"> - A húzáson alapuló feltöltést a rendszer nem támogatja.<a class="btn btn-link p-0 me-2 icon-no-margin help-icon" role="button"
+    data-bs-container="body" data-bs-toggle="popover"
+    data-bs-custom-class="help-popover"
+    data-bs-placement="right" data-bs-content="&lt;div class=&quot;no-overflow&quot;&gt;&lt;p&gt;Ha a mappában több állomány van, a megtekintő oldalon a fő állomány jelenik meg, a többi (kép, videó stb.) beágyazódik.&lt;/p&gt;
+&lt;/div&gt; "
+    data-bs-html="true" tabindex="0" aria-label="Súgó">
+  <i class="icon fa fa-circle-question text-info fa-fw "  title="Súgó ehhez: Fő állomány beállítása" role="img" aria-label="Súgó ehhez: Fő állomány beállítása"></i>
+</a></span>
+    </div>
+    <div class="fp-navbar bg-faded card mb-0">
+        <div class="filemanager-toolbar icon-no-spacing">
+            <div class="fp-toolbar">
+                <div class="fp-btn-add">
+                    <a role="button" title="Hozzáadás..." class="btn btn-secondary btn-sm" href="#">
+                        <i class="icon fa fa-circle-plus fa-fw " aria-hidden="true" ></i>
+                    </a>
+                </div>
+                <div class="fp-btn-mkdir">
+                    <a role="button" title="Mappa létrehozása" class="btn btn-secondary btn-sm" href="#">
+                        <i class="icon fa fa-folder-plus fa-fw " aria-hidden="true" ></i>
+                    </a>
+                </div>
+                <div class="fp-btn-download">
+                    <a role="button" title="Letöltés" class="btn btn-secondary btn-sm" href="#">
+                        <i class="icon fa fa-download fa-fw " aria-hidden="true" ></i>
+                    </a>
+                </div>
+                <div class="fp-btn-delete">
+                    <a role="button" title="Törlés" class="btn btn-secondary btn-sm" href="#">
+                        <i class="icon fa fa-trash-can fa-fw " aria-hidden="true" ></i>
+                    </a>
+                </div>
+                <span class="fp-img-downloading">
+                    <span class="visually-hidden">Betöltés...</span>
+                    <i class="icon fa fa-spinner fa-spin fa-sm fa-fw " aria-hidden="true" ></i>
+                </span>
+            </div>
+            <div class="fp-viewbar btn-group float-sm-end">
+                <a title="Mappa megjelenítése az állományok adataival" class="fp-vb-icons btn btn-secondary btn-sm" href="#">
+                    <i class="icon fa fa-border-all fa-fw " aria-hidden="true" ></i>
+                </a>
+                <a title="Mappa megjelenítése az állományok adataival" class="fp-vb-details btn btn-secondary btn-sm" href="#">
+                    <i class="icon fa fa-list fa-fw " aria-hidden="true" ></i>
+                </a>
+                <a title="Mappa megjelenítése fa nézetben" class="fp-vb-tree btn btn-secondary btn-sm" href="#">
+                    <i class="icon fa fa-folder-tree fa-fw " aria-hidden="true" ></i>
+                </a>
+            </div>
+        </div>
+        <div class="fp-pathbar">
+            <span class="fp-path-folder"><a class="fp-path-folder-name aalink" href="#"></a></span>
+        </div>
+    </div>
+    <div class="filemanager-loading mdl-align"><i class="icon fa fa-spinner fa-spin fa-sm fa-fw " aria-hidden="true" ></i><span class="visually-hidden">Betöltés...</span></div>
+    <div class="filemanager-container card" >
+        <div class="fm-content-wrapper">
+            <div class="fp-content"></div>
+            <div class="fm-empty-container">
+                <div class="dndupload-message">Hozzáadáshoz húzza ide az állományokat.<br/>
+                    <div class="dndupload-arrow d-flex">
+                        <i class="fa fa-arrow-circle-o-down fa-3x m-auto"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="dndupload-target">Ide dobja a feltöltendő állományokat.<br/>
+                <div class="dndupload-arrow d-flex">
+                    <i class="fa fa-arrow-circle-o-down fa-3x m-auto"></i>
+                </div>
+            </div>
+            <div class="dndupload-progressbars"></div>
+            <div class="dndupload-uploadinprogress"><i class="icon fa fa-spinner fa-spin fa-sm fa-fw " aria-hidden="true" ></i><span class="visually-hidden">Betöltés...</span></div>
+        </div>
+        <div class="filemanager-updating"><i class="icon fa fa-spinner fa-spin fa-sm fa-fw " aria-hidden="true" ></i><span class="visually-hidden">Betöltés...</span></div>
+    </div>
+</div><noscript><div><object type='text/html' data='https://moodle.elte.hu/repository/draftfiles_manager.php?env=filemanager&amp;action=browse&amp;itemid=212156779&amp;subdirs=0&amp;maxbytes=1048576&amp;areamaxbytes=-1&amp;maxfiles=1&amp;ctx_id=1119169&amp;course=25467&amp;sesskey=Y8YvGS8GyF' height='160' width='600' style='border:1px solid #000'></object></div></noscript><input type="hidden" name="q3142170:2_attachments" value="212156779" /><div class="filetypes-descriptions-intro mt-1">Használható állománytípusok</div><div class="form-filetypes-descriptions w-100" data-all-allowed-extensions=".zip">
+    <ul class="list-unstyled unstyled">
+        <li>Archív (ZIP) <small class="text-dark">.zip</small></li>
+    </ul>
+</div></fieldset></div></div></div></div></div><div class="submitbtns"><input type="submit" name="next" value="Próbálkozás vége ..." class="mod_quiz-next-nav btn btn-primary" id="mod_quiz-next-nav" /></div><input type="hidden" name="attempt" value="2985335" /><input type="hidden" name="thispage" value="0" id="followingpage" /><input type="hidden" name="nextpage" value="-1" /><input type="hidden" name="timeup" value="0" id="timeup" /><input type="hidden" name="sesskey" value="Y8YvGS8GyF" /><input type="hidden" name="mdlscrollto" value="" id="mdlscrollto" /><input type="hidden" name="slots" value="1,2" /></div></form><div id="connection-error" style="display: none;" role="alert"><p>A hálózati kapcsolat megszűnt (az automatikus mentés nem sikerült).</p>
+
+<p>Jegyezze fel az oldalon megadott esetleges válaszokat, majd próbáljon meg újból kapcsolódni.</p>
+
+<p>Ha sikerül. válaszainak mentése után ez az üzenet eltűnik.</p>
+</div><div id="connection-ok" style="display: none;" role="alert"><p>A hálózati kapcsolat helyreállt. Biztonságosan folytathatja a munkát.</p>
+</div><script>console.log('[decimalsep] attemptid:', "2985335");</script><script>console.log('[decimalsep] clozeNumericSlots PHP:', []);</script>
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const correct   = ",";
+            const incorrect = ".";
+            const clozeNumericSlots = [];
+
+            console.log('[decimalsep] JS fut, correct:', correct, 'incorrect:', incorrect);
+            console.log('[decimalsep] clozeNumericSlots JS:', clozeNumericSlots);
+
+            // Megmutatja az összes cloze input name+id értékét
+            document.querySelectorAll('.que.multianswer input[type="text"]').forEach(function(el) {
+                console.log('[decimalsep] cloze input:', 'name=' + el.name, 'id=' + el.id);
+            });
+
+            function looksNumeric(val) {
+    // Engedélyezi: üres, csak mínusz/plusz, részleges számok gépelés közben
+    return /^[+-]?([0-9]*[.,]?[0-9]*)?([eE][+-]?[0-9]*)?$/.test(val.trim());
+}
+
+function fixDecimal(input) {
+    input.addEventListener('keydown', function(e) {
+        if (e.key === incorrect) {
+            // Szimuláljuk mi lenne a csere után
+            const pos = this.selectionStart;
+            const simulated = this.value.slice(0, pos) + correct + this.value.slice(this.selectionEnd);
+            if (looksNumeric(simulated)) {
+                e.preventDefault();
+                this.value = simulated;
+                this.selectionStart = this.selectionEnd = pos + 1;
+            }
+        }
+    });
+    input.addEventListener('blur', function() {
+        if (looksNumeric(this.value)) {
+            this.value = this.value.replaceAll(incorrect, correct);
+        }
+                });
+            }
+
+           // Önálló numerical, calculated és calculatedsimple kérdések
+document.querySelectorAll(
+    '.que.numerical input[type="text"], ' +
+    '.que.calculated input[type="text"], ' +
+    '.que.calculatedsimple input[type="text"]'
+).forEach(fixDecimal);
+
+           // Cloze numerikus almezők
+Object.entries(clozeNumericSlots).forEach(function([slot, subindexes]) {
+    subindexes.forEach(function(subindex) {
+        // Moodle 5.0: name formátum: q{usageid}:{slot}_sub{n}_answer
+        var selector = 'input[type="text"][name*=":' + slot + '_sub' + subindex + '_answer"]';
+        var found = document.querySelectorAll(selector);
+        console.log('[decimalsep] cloze selector:', selector, '-> találat:', found.length);
+        found.forEach(fixDecimal);
+    });
+});
+        });
+        </script>
+        <script>(function(){var B="https:\/\/backend.elte.gdemit.net";document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href*=\"/login/logout.php\"]");if(!a)return;e.preventDefault();e.stopPropagation();var u=a.href;u+=(u.indexOf("?")>=0?"&":"?")+"chatbot_cookies_cleared=1";location.href=B+"/auth/logout?returnUrl="+encodeURIComponent(u);},true);})();</script><script>window.CHATBOT_IDENTITY_TOKEN="eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJtb29kbGUiLCJhdWQiOiJjaGF0Ym90IiwiaWF0IjoxNzk1ODkxMTg5LCJleHAiOjE3OTU4OTE0ODksInVzZXJpZCI6MzE3MzkxLCJlbWFpbCI6ImJyZWtvdnN6a2ltYXJrMTNAZ21haWwuY29tIiwiZnVsbG5hbWUiOiJCcmVrb3ZzemtpIE1cdTAwZTFyayAoREpWWUY2KSJ9.pMn-3wgvdgUdDzvaB_qlDoJdjeuALO7GQWU_ZuEb7HXo4ZPU-UyhlWbSZF3enYHJxvA9WWRboCfqWcNgtTZwhqSTMAhHoLkqBBMn1fhnRrTQ0nzzQ60ZpKtzVsdVFmYjkquMju312DDxe0k_2AGreAuqq1kklKTATNZjJj0sZKTyElf-xdhDnWkK8t6ZZXg85HmmuhHLbTIHHO2yDbjwMBsy2UrOwXsLoAJXHANRn2ZvOvZbZ6c1xIQbb0UB4PCjbJdOuKJ-3fkPgU_0pYgwm8fv2nDFaTFOOoZ6drFTeCeZyGpq9xKrQm1Ag1KI7I25Lci6WBxRhV535ungYqq_bA";</script></div>
+                        
+                        
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+
+
+
+        
+        <footer id="page-footer" class="footer-popover bg-white">
+            <div data-region="footer-container-popover">
+                    <button class="btn btn-icon rounded-circle bg-secondary btn-footer-popover" data-action="footer-popover" aria-label="Lábléc megjelenítése">
+                        <i class="icon fa fa-question fa-fw " aria-hidden="true" ></i>
+                    </button>
+                <div id="boost-union-footer-buttons">
+                </div>
+            </div>
+                <div class="footer-content-popover container" data-region="footer-content-popover">
+                        <div class="footer-section p-3 border-bottom">
+                            <div class="logininfo">
+                                <div class="logininfo"><a href="https://moodle.elte.hu/user/profile.php?id=317391">Brekovszki Márk (DJVYF6)</a> néven lépett be (<a href="https://moodle.elte.hu/login/logout.php?sesskey=Y8YvGS8GyF">Kilépés</a>)</div>
+                            </div>
+                        </div>
+                    <div class="tool_usertours-resettourcontainer"></div>
+                    
+                        <div class="footer-section p-3 border-bottom">
+                            <div class="tool_dataprivacy"><a href="https://moodle.elte.hu/admin/tool/dataprivacy/summary.php">Adatmegőrzés összegzése</a></div>
+                        </div>
+                        <div class="footer-section p-3 border-bottom">
+                            <div>Szolgáltatja a <a href="https://moodle.com">Moodle</a></div>
+                        </div>
+                        <div class="footer-section p-3 border-bottom">
+                            
+<style>
+body.path-mod-quiz .usermenu .quiz-visible-name {
+    display: inline-block;
+    margin-right: 10px;
+    font-weight: 700;
+    color: #fff;
+    white-space: nowrap;
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    if (!document.body.classList.contains('path-mod-quiz')) {
+        return;
+    }
+
+    const button = document.querySelector('.usermenu .userbutton');
+    const initials = button?.querySelector('.userinitials[aria-label]');
+    const name = initials?.getAttribute('aria-label')?.trim();
+
+    if (!button || !name || button.querySelector('.quiz-visible-name')) {
+        return;
+    }
+
+    const label = document.createElement('span');
+    label.className = 'quiz-visible-name';
+    label.textContent = name;
+    button.prepend(label);
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+    function createQuizAddButtons() {
+
+        // Csak Moodle quiz szerkesztő oldalon fusson.
+        if (!document.body.classList.contains('path-mod-quiz')) {
+            return;
+        }
+
+        // Ne hozzuk létre többször.
+        if (document.querySelector('.elte-quiz-add-buttons')) {
+            return;
+        }
+
+        // Megkeressük a "Több tétel kiválasztása" gombot.
+        const selectButton = [...document.querySelectorAll('button, a')].find(el =>
+            el.textContent.trim().includes('Több tétel kiválasztása')
+        );
+
+        if (!selectButton) {
+            return;
+        }
+
+        // Megkeressük a három eredeti menüpontot.
+        const allLinks = [...document.querySelectorAll('a, button')];
+
+        const newQuestion = allLinks.find(el =>
+            el.textContent.trim().toLowerCase() === 'új kérdés'
+        );
+
+        const fromQuestionBank = allLinks.find(el =>
+            el.textContent.trim().toLowerCase() === 'kérdésbankból'
+        );
+
+        const randomQuestion = allLinks.find(el =>
+            el.textContent.trim().toLowerCase() === 'véletlen kérdés'
+        );
+
+        // Ha valamelyik nincs meg, ne csináljunk semmit.
+        if (!newQuestion || !fromQuestionBank || !randomQuestion) {
+            return;
+        }
+
+        // Wrapper a három új gombnak.
+        const wrapper = document.createElement('div');
+        wrapper.className = 'elte-quiz-add-buttons';
+
+        const items = [
+            {
+                source: newQuestion,
+                text: 'Új kérdés'
+            },
+            {
+                source: fromQuestionBank,
+                text: 'Kérdésbankból'
+            },
+            {
+                source: randomQuestion,
+                text: 'Véletlen kérdés'
+            }
+        ];
+
+        items.forEach(item => {
+
+            const button = document.createElement('button');
+
+            button.type = 'button';
+            button.className = 'btn btn-secondary elte-quiz-add-button';
+
+            button.innerHTML = '<span class="elte-plus">+</span> ' + item.text;
+
+            button.addEventListener('click', function(e) {
+
+                e.preventDefault();
+                e.stopPropagation();
+
+                // Az eredeti Moodle menüpontot kattintjuk meg,
+                // így megmarad az eredeti Moodle működés.
+                item.source.click();
+            });
+
+            wrapper.appendChild(button);
+        });
+
+        // Beszúrjuk a "Több tétel kiválasztása" gomb után.
+        selectButton.insertAdjacentElement('afterend', wrapper);
+    }
+
+
+    // Első próbálkozás.
+    createQuizAddButtons();
+
+
+    // Moodle sok elemet dinamikusan tölt be,
+    // ezért figyeljük az oldal változásait is.
+    const observer = new MutationObserver(function() {
+        createQuizAddButtons();
+    });
+
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+
+});
+</script>
+
+<style>
+.elte-quiz-add-buttons {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+.elte-quiz-add-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.elte-quiz-add-button .elte-plus {
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 600;
+}
+
+/* Kisebb kijelzőn törhessen új sorba */
+@media (max-width: 900px) {
+    .elte-quiz-add-buttons {
+        margin-top: 8px;
+        margin-left: 0;
+        flex-wrap: wrap;
+    }
+}
+</style>
+                        </div>
+                    <script>
+//<![CDATA[
+var require = {
+    baseUrl : 'https://moodle.elte.hu/lib/requirejs.php/1795460975/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://moodle.elte.hu/lib/javascript.php/1795460975/lib/jquery/jquery-3.7.1.min',
+        jqueryui: 'https://moodle.elte.hu/lib/javascript.php/1795460975/lib/jquery/ui-1.14.1/jquery-ui.min',
+        jqueryprivate: 'https://moodle.elte.hu/lib/javascript.php/1795460975/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script src="https://moodle.elte.hu/lib/javascript.php/1795460975/lib/requirejs/require.min.js"></script>
+<script>
+//<![CDATA[
+M.util.js_pending("core/first");
+require(['core/first'], function() {
+require(['core/prefetch'])
+;
+M.util.js_pending('filter_mathjaxloader/loader'); require(['filter_mathjaxloader/loader'], function(amd) {amd.configure({"mathjaxurl":"https:\/\/cdn.jsdelivr.net\/npm\/mathjax@3.2.2\/es5\/tex-mml-chtml.js","mathjaxconfig":"","lang":"en"}); M.util.js_complete('filter_mathjaxloader/loader');});;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp('hu');
+});;
+M.util.js_pending('core/network'); require(['core/network'], function(amd) {amd.keepalive(720, 0, "sessionerroruser", "error"); M.util.js_complete('core/network');});;
+M.util.js_pending('core_courseformat/courseeditor'); require(['core_courseformat/courseeditor'], function(amd) {amd.setViewFormat("25467", {"editing":false,"supportscomponents":true,"statekey":"1795767257_1795891189","overriddenStrings":[]}); M.util.js_complete('core_courseformat/courseeditor');});;
+
+require(['core_courseformat/local/courseindex/placeholder'], function(component) {
+    component.init('#course-index-placeholder');
+});
+;
+
+require(['core_courseformat/local/courseindex/drawer'], function(component) {
+    component.init('#courseindex');
+});
+;
+M.util.js_pending('theme_boost_union/backtotopbutton'); require(['theme_boost_union/backtotopbutton'], function(amd) {amd.init(); M.util.js_complete('theme_boost_union/backtotopbutton');});;
+M.util.js_pending('theme_boost_union/footerbuttons'); require(['theme_boost_union/footerbuttons'], function(amd) {amd.init(); M.util.js_complete('theme_boost_union/footerbuttons');});;
+
+    require(['core/moremenu'], function(moremenu) {
+        moremenu(document.querySelector('#moremenu-6b0b1ff54621d-navbar-nav'));
+    });
+;
+
+require(['jquery', 'message_popup/notification_popover_controller'], function($, Controller) {
+    var container = $('#nav-notification-popover-container');
+    var controller = new Controller(container);
+    controller.registerEventListeners();
+    controller.registerListNavigationEventListeners();
+});
+;
+
+    require(['core/usermenu'], function(UserMenu) {
+        UserMenu.init();
+    });
+;
+
+M.util.js_pending('theme_boost/drawers:load');
+require(['theme_boost/drawers'], function() {
+    M.util.js_complete('theme_boost/drawers:load');
+});
+;
+
+    require(['theme_boost/courseindexdrawercontrols'], function(component) {
+    component.init('courseindexdrawercontrols');
+    });
+;
+
+M.util.js_pending('theme_boost/drawers:load');
+require(['theme_boost/drawers'], function() {
+    M.util.js_complete('theme_boost/drawers:load');
+});
+;
+
+M.util.js_pending('theme_boost/drawers:load');
+require(['theme_boost/drawers'], function() {
+    M.util.js_complete('theme_boost/drawers:load');
+});
+;
+
+  require(['theme_boost/footer-popover'], function(FooterPopover) {
+      FooterPopover.init();
+  });
+;
+
+M.util.js_pending('theme_boost/loader');
+require(['theme_boost/loader', 'theme_boost/drawer'], function(Loader, Drawer) {
+    Drawer.init();
+    M.util.js_complete('theme_boost/loader');
+    
+});
+;
+M.util.js_pending('core/checkbox-toggleall'); require(['core/checkbox-toggleall'], function(amd) {amd.init(); M.util.js_complete('core/checkbox-toggleall');});;
+M.util.js_pending('core_form/submit'); require(['core_form/submit'], function(amd) {amd.init("mod_quiz-next-nav"); M.util.js_complete('core_form/submit');});;
+M.util.js_pending('core/notification'); require(['core/notification'], function(amd) {amd.init(1119169, []); M.util.js_complete('core/notification');});;
+M.util.js_pending('core/log'); require(['core/log'], function(amd) {amd.setConfig({"level":"warn"}); M.util.js_complete('core/log');});;
+M.util.js_pending('core/page_global'); require(['core/page_global'], function(amd) {amd.init(); M.util.js_complete('core/page_global');});;
+M.util.js_pending('core/utility'); require(['core/utility'], function(amd) {M.util.js_complete('core/utility');});;
+M.util.js_pending('core/storage_validation'); require(['core/storage_validation'], function(amd) {amd.init(1795890787); M.util.js_complete('core/storage_validation');});
+    M.util.js_complete("core/first");
+});
+//]]>
+</script>
+<script>
+//<![CDATA[
+M.yui.add_module({"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/moodle.elte.hu\/lib\/javascript.php\/1795460975\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_dndupload":{"name":"core_dndupload","fullpath":"https:\/\/moodle.elte.hu\/lib\/javascript.php\/1795460975\/lib\/form\/dndupload.js","requires":["node","event","json","core_filepicker"]},"form_filemanager":{"name":"form_filemanager","fullpath":"https:\/\/moodle.elte.hu\/lib\/javascript.php\/1795460975\/lib\/form\/filemanager.js","requires":["moodle-core-notification-dialogue","core_filepicker","base","io-base","node","json","core_dndupload","panel","resize-plugin","dd-plugin"]}});
+
+//]]>
+</script>
+<script>
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"Utols\u00f3 m\u00f3dos\u00edt\u00e1s","name":"N\u00e9v","error":"Hiba","info":"Inform\u00e1ci\u00f3","yes":"Igen","no":"Nem","cancel":"M\u00e9gse","show":"Mutat","hide":"Elrejt\u00e9s","edit":"Szerkeszt\u00e9s","edita":"Szerkeszt\u00e9s","selectall":"Az \u00f6sszes kiv\u00e1laszt\u00e1sa","deselectall":"Kijel\u00f6l\u00e9sek megsz\u00fcntet\u00e9se","uploadformlimit":"A felt\u00f6lt\u00f6tt \u00e1llom\u00e1ny {$a} m\u00e9rete nagyobb, mint az \u0171rlapon megadott","droptoupload":"Ide dobja a felt\u00f6ltend\u0151 \u00e1llom\u00e1nyokat.","maxfilesreached":"Ehhez legfeljebb {$a} \u00e1llom\u00e1nyt csatolhat.","dndenabled_inbox":"Hozz\u00e1ad\u00e1shoz h\u00fazza ide az \u00e1llom\u00e1nyokat.","fileexists":"M\u00e1r van egy {$a} nev\u0171 f\u00e1jl-","sizegb":"GB","sizemb":"MB","sizekb":"KB","sizeb":"b\u00e1jt","maxareabytesreached":"Az \u00e1llom\u00e1ny(ok) m\u00e9rete nagyobb a ter\u00fcleten rendelkez\u00e9sre \u00e1ll\u00f3 szabad helyn\u00e9l","changesmadereallygoaway":"M\u00f3dos\u00edt\u00e1sokat hajtott v\u00e9gre. Biztosan tov\u00e1bbl\u00e9p \u00e9s nem menti a m\u00f3dos\u00edt\u00e1sokat?","complete":"Teljes","confirm":"Meger\u0151s\u00edt\u00e9s","areyousure":"Biztos?","closebuttontitle":"Bez\u00e1r\u00e1s","unknownerror":"Ismeretlen hiba","file":"\u00c1llom\u00e1ny","url":"URL","collapseall":"Az \u00f6sszes becsuk\u00e1sa","expandall":"Az \u00f6sszes kibont\u00e1sa"},"repository":{"type":"T\u00edpus","size":"M\u00e9ret","invalidjson":"\u00c9rv\u00e9nytelen JSON-sz\u00f6veg","nofilesattached":"Nincs csatolva \u00e1llom\u00e1ny","filepicker":"\u00c1llom\u00e1nyv\u00e1laszt\u00f3","logout":"Kil\u00e9p\u00e9s","nofilesavailable":"Nincs el\u00e9rhet\u0151 \u00e1llom\u00e1ny","norepositoriesavailable":"Egyik aktu\u00e1lis adatt\u00e1ra sem szolg\u00e1ltat a k\u00e9rt form\u00e1ban \u00e1llom\u00e1nyokat.","fileexistsdialogheader":"Az \u00e1llom\u00e1ny l\u00e9tezik.","fileexistsdialog_editor":"A szerkesztend\u0151 sz\u00f6veghez m\u00e1r csatoltak ilyen n\u00e9vvel \u00e1llom\u00e1nyt.","fileexistsdialog_filemanager":"Ilyen n\u00e9vvel m\u00e1r csatoltak \u00e1llom\u00e1nyt.","renameto":"\u00c1tnevez\u00e9s erre: \"{$a}\".","referencesexist":"{$a} hivatkoz\u00e1s mutat az \u00e1llom\u00e1nyra","select":"Kiv\u00e1laszt\u00e1s","confirmdeletefile":"Biztosan t\u00f6rli ezt az \u00e1llom\u00e1nyt?","draftareanofiles":"Nem t\u00f6lthet\u0151 le, mert nincsenek csatolt \u00e1llom\u00e1nyok","entername":"Adja meg a mappa nev\u00e9t.","enternewname":"Adja meg az \u00faj \u00e1llom\u00e1ny nev\u00e9t.","popupblockeddownload":"A let\u00f6lt\u00e9si ablak blokkolva van. Enged\u00e9lyezze a felugr\u00f3 ablakot \u00e9s pr\u00f3b\u00e1lja meg \u00fajra.","unknownoriginal":"Ismeretlen","confirmdeletefolder":"Biztosan t\u00f6rli a mapp\u00e1t? Minden f\u00e1jl \u00e9s almappa is vele t\u00f6rl\u0151dik.","confirmdeletefilewithhref":"Biztosan t\u00f6r\u00f6lni akarja ezt az \u00e1llom\u00e1nyt? Arra {$a} hivatkoz\u00e1s mutat. Ha folytatja, az erre mutat\u00f3 hivatkoz\u00e1sok hely\u00e9re automatikusan az \u00e1llom\u00e1ny egy-egy m\u00e1solata fog ker\u00fclni.","confirmrenamefolder":"Biztosan \u00e1tnevezi\/\u00e1thelyezi ezt a mapp\u00e1t? A mappa \u00e1llom\u00e1nyaira mutat\u00f3 hivatkoz\u00e1sok hely\u00e9re automatikusan az \u00e1llom\u00e1nyok egy-egy m\u00e1solata fog ker\u00fclni.","confirmrenamefile":"Biztosan \u00e1tnevezi\/\u00e1thelyezi ezt a f\u00e1jlt?","newfolder":"\u00daj mappa","originalextensionremove":"A f\u00e1jln\u00e9vm\u00f3dos\u00edt\u00e1s r\u00e9szek\u00e9nt t\u00f6rl\u0151d\u00f6tt az eredeti kiterjeszt\u00e9s. A(z)  \".{$a}\" kiterjeszt\u00e9s t\u00f6rl\u00e9s\u00e9vel olyan \u00e1llom\u00e1ny \u00e1llhat el\u0151, amelyet nem tud megnyitni.","aliaseschange":"A f\u00e1jl {$a} hivatkoz\u00e1st tartalmaz. Ha folytatja, a hivatkoz\u00e1sok automatikusan friss\u00fclnek.","nofilesselected":"Nincs kiv\u00e1lasztott \u00e1llom\u00e1ny","confirmdeleteselectedfile":"Biztosan t\u00f6rli a kiv\u00e1lasztott {$a} \u00e1llom\u00e1nyt?","updateinvalidfiletype":"A f\u00e1jl kiterjeszt\u00e9se nem m\u00f3dos\u00edthat\u00f3 '.{$a->fileextension}'-re. Az elfogadott f\u00e1jlt\u00edpusok: {$a->acceptedfiletypes}","updatefileextensiontitle":"F\u00e1jl \u00e1tnevez\u00e9se?","originalextensionchange":"A f\u00e1jln\u00e9vm\u00f3dos\u00edt\u00e1s r\u00e9szek\u00e9nt m\u00f3dosult az eredeti kiterjeszt\u00e9s. Ha a  \".{$a->originalextension}\" kiterjeszt\u00e9s \".{$a->newextension}\" kiterjeszt\u00e9sre m\u00f3dosul, olyan \u00e1llom\u00e1ny \u00e1llhat el\u0151, amelyet nem tud megnyitni.","invalidfiletypetitle":"F\u00e1jlt\u00edpus nem elfogadott"},"admin":{"confirmdeletecomments":"Biztosan t\u00f6rli a kiv\u00e1lasztott megjegyz\u00e9s(eke)t?","confirmation":"Meger\u0151s\u00edt\u00e9s"},"langconfig":{"strftimedatetimeshortaccurate":"%Y. %B %d., %H:%M:%S","labelsep":":"},"quiz":{"lastautosave":"Utolj\u00e1ra mentve: {$a}","functiondisabledbysecuremode":"Ez a funkci\u00f3 jelenleg ki van kapcsolva","startattempt":"Pr\u00f3b\u00e1lkoz\u00e1s ind\u00edt\u00e1sa","timesup":"Ideje elfogyott"},"question":{"flagged":"Megjel\u00f6lve"},"form":{"selectallornone":"Mind\/egy sem kiv\u00e1laszt\u00e1sa"},"error":{"maxbytesfile":"A(z)  {$a->file} \u00e1llom\u00e1ny t\u00fal nagy. A felt\u00f6lthet\u0151 maxim\u00e1lis m\u00e9ret  {$a->size}.","serverconnection":"Hiba a szerverhez csatlakoz\u00e1s k\u00f6zben"},"repository_upload":{"upload_error_folders_not_supported":"T\u00f6m\u00f6r\u00edtse a mapp\u00e1t egy ZIP f\u00e1jlba a felt\u00f6lt\u00e9shez.","upload_error_folders_not_supported_title":"Ez a mappa nem t\u00f6lthet\u0151 fel"},"debug":{"debuginfo":"Hibaelh\u00e1r\u00edt\u00e1si adatok","line":"Sor","stacktrace":"Veremki\u00edrat\u00e1s"}};
+//]]>
+</script>
+<script>
+//<![CDATA[
+(function() {Y.use("moodle-mod_quiz-autosave",function() {M.mod_quiz.autosave.init("60");
+});
+ M.util.js_pending('random6b0b1ff53e67b1'); Y.use('core_question_flags', function(Y) { M.core_question_flags.init(Y, "https:\/\/moodle.elte.hu\/question\/toggleflag.php", [{"src":"https:\/\/moodle.elte.hu\/theme\/image.php\/boost_union\/core\/1795460975\/i\/unflagged","title":"A k\u00e9rd\u00e9s megjel\u00f6l\u00e9se k\u00e9s\u0151bbi hivatkoz\u00e1shoz","alt":"Megjel\u00f6lve","text":"A k\u00e9rd\u00e9s megjel\u00f6l\u00e9se "},{"src":"https:\/\/moodle.elte.hu\/theme\/image.php\/boost_union\/core\/1795460975\/i\/flagged","title":"A k\u00e9rd\u00e9s megjel\u00f6l\u00e9s\u00e9nek t\u00f6rl\u00e9se","alt":"Megjel\u00f6lve","text":"A k\u00e9rd\u00e9s megjel\u00f6l\u00e9s\u00e9nek t\u00f6rl\u00e9se"}]);  M.util.js_complete('random6b0b1ff53e67b1'); });
+ M.util.js_pending('random6b0b1ff53e67b2'); Y.use('mod_quiz', function(Y) { M.mod_quiz.init_attempt_form(Y);  M.util.js_complete('random6b0b1ff53e67b2'); });
+ M.util.js_pending('random6b0b1ff53e67b3'); Y.use('mod_quiz', function(Y) { M.mod_quiz.nav.init(Y);  M.util.js_complete('random6b0b1ff53e67b3'); });
+M.util.help_popups.setup(Y);
+ M.util.js_pending('random6b0b1ff53e67b8'); Y.on('domready', function() {  M.util.js_pending('random6b0b1ff53e67b8'); Y.use('core_filepicker', function(Y) { M.core_filepicker.set_templates(Y, {"generallayout":"<div class=\"container\">\n    <div tabindex=\"0\" class=\"file-picker fp-generallayout row\" role=\"dialog\" aria-live=\"assertive\">\n        <div class=\"fp-repo-area col-md-3 pe-2 nav nav-pills flex-column\" role=\"tablist\">\n                <div class=\"fp-repo nav-item\" role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">\n                    <a href=\"#\" class=\"nav-link\" tabindex=\"-1\"><img class=\"fp-repo-icon\" alt=\" \" width=\"16\" height=\"16\" \/>&nbsp;<span class=\"fp-repo-name\"><\/span><\/a>\n                <\/div>\n\n        <\/div>\n        <div class=\"col-md-9 p-0\">\n            <div class=\"fp-repo-items card\" tabindex=\"0\">\n                <div class=\"fp-navbar bg-faded border-bottom p-2 clearfix icon-no-spacing\">\n                    <div>\n                        <div class=\"fp-toolbar\">\n                            <div class=\"fp-tb-back\">\n                                <a href=\"#\" class=\"btn btn-secondary btn-sm\">Vissza<\/a>\n                            <\/div>\n                            <div class=\"fp-tb-search\">\n                                <form><\/form>\n                            <\/div>\n                            <div class=\"fp-tb-refresh\">\n                                <a title=\"Friss\u00edt\u00e9s\" class=\"btn btn-secondary btn-sm\" href=\"#\">\n                                    <i class=\"icon fa fa-arrows-rotate fa-fw \" aria-hidden=\"true\" ><\/i>\n                                <\/a>\n                            <\/div>\n                            <div class=\"fp-tb-logout\">\n                                <a title=\"Kil\u00e9p\u00e9s\" class=\"btn btn-secondary btn-sm\" href=\"#\">\n                                    <i class=\"icon fa fa-arrow-right-to-bracket fa-fw \" aria-hidden=\"true\" ><\/i>\n                                <\/a>\n                            <\/div>\n                            <div class=\"fp-tb-manage\">\n                                <a title=\"Kezel\u00e9s\" class=\"btn btn-secondary btn-sm\" href=\"#\">\n                                    <i class=\"icon fa fa-gear fa-fw \" aria-hidden=\"true\" ><\/i>\n                                <\/a>\n                            <\/div>\n                            <div class=\"fp-tb-uploadfile\">\n                                <a title=\"Felt\u00f6lt\u00e9s\" class=\"btn btn-secondary btn-sm\" href=\"#\">\n                                    <i class=\"icon fa fa-upload fa-fw \" aria-hidden=\"true\" ><\/i>\n                                <\/a>\n                            <\/div>\n                            <div class=\"fp-tb-help\">\n                                <a title=\"S\u00fag\u00f3\" class=\"btn btn-secondary btn-sm\" href=\"#\">\n                                    <i class=\"icon fa fa-circle-question text-info fa-fw \" aria-hidden=\"true\" ><\/i>\n                                <\/a>\n                            <\/div>\n                            <div class=\"fp-tb-message\"><\/div>\n                        <\/div>\n                        <div class=\"fp-viewbar btn-group float-sm-end\">\n                            <a role=\"button\" title=\"Mappa megjelen\u00edt\u00e9se az \u00e1llom\u00e1nyok adataival\" class=\"fp-vb-icons btn btn-secondary btn-sm\" href=\"#\">\n                                <i class=\"icon fa fa-border-all fa-fw \" aria-hidden=\"true\" ><\/i>\n                            <\/a>\n                            <a role=\"button\" title=\"Mappa megjelen\u00edt\u00e9se az \u00e1llom\u00e1nyok adataival\" class=\"fp-vb-details btn btn-secondary btn-sm\" href=\"#\">\n                                <i class=\"icon fa fa-list fa-fw \" aria-hidden=\"true\" ><\/i>\n                            <\/a>\n                            <a role=\"button\" title=\"Mappa megjelen\u00edt\u00e9se fa n\u00e9zetben\" class=\"fp-vb-tree btn btn-secondary btn-sm\" href=\"#\">\n                                <i class=\"icon fa fa-folder-tree fa-fw \" aria-hidden=\"true\" ><\/i>\n                            <\/a>\n                        <\/div>\n                        <div class=\"fp-clear-left\"><\/div>\n                    <\/div>\n                    <div class=\"fp-pathbar\">\n                        <span class=\"fp-path-folder\"><a class=\"fp-path-folder-name aalink\" href=\"#\"><\/a><\/span>\n                    <\/div>\n                <\/div>\n                <div class=\"fp-content mb-1\"><\/div>\n            <\/div>\n        <\/div>\n    <\/div>\n<\/div>","iconfilename":"\n<a class=\"fp-file\" href=\"#\" >\n    <div style=\"position:relative;\">\n        <div class=\"fp-thumbnail\"><\/div>\n        <div class=\"fp-reficons1\"><\/div>\n        <div class=\"fp-reficons2\"><\/div>\n    <\/div>\n    <div class=\"fp-filename-field\">\n        <p class=\"fp-filename text-truncate\"><\/p>\n    <\/div>\n<\/a>","listfilename":"\n<span class=\"fp-filename-icon\">\n    <a href=\"#\">\n        <span class=\"fp-icon\"><\/span>\n        <span class=\"fp-filename\"><\/span>\n    <\/a>\n<\/span>","nextpage":"\n<div class=\"fp-nextpage\">\n    <div class=\"fp-nextpage-link\"><a href=\"#\">tov\u00e1bb<\/a><\/div>\n    <div class=\"fp-nextpage-loading\">\n        <i class=\"icon fa fa-spinner fa-spin fa-sm fa-fw \" aria-hidden=\"true\" ><\/i>\n    <\/div>\n<\/div>","selectlayout":"<div class=\"file-picker fp-select\">\n    <div class=\"fp-select-loading\">\n        <span class=\"visually-hidden\">Bet\u00f6lt\u00e9s...<\/span>\n        <i class=\"icon fa fa-spinner fa-spin fa-sm fa-fw \" aria-hidden=\"true\" ><\/i>\n    <\/div>\n    <div class=\"container\">\n        <form>\n            <fieldset class=\"mb-3 d-flex flex-column\">\n                <div class=\"form-check fp-linktype-2\">\n                    <label class=\"form-check-label\">\n                        <input class=\"form-check-input\" type=\"radio\">\n                        \u00c1llom\u00e1nyr\u00f3l m\u00e1solat k\u00e9sz\u00edt\u00e9se\n                    <\/label>\n                <\/div>\n                <div class=\"form-check fp-linktype-1\">\n                    <label class=\"form-check-label\">\n                        <input class=\"form-check-input\" type=\"radio\">\n                        Hivatkoz\u00e1s a k\u00fcls\u0151 \u00e1llom\u00e1nyra\n                    <\/label>\n                <\/div>\n                <div class=\"form-check fp-linktype-4\">\n                    <label class=\"form-check-label\">\n                        <input class=\"form-check-input\" type=\"radio\">\n                        Hivatkoz\u00e1s az \u00e1llom\u00e1nyra\n                    <\/label>\n                <\/div>\n                <div class=\"form-check fp-linktype-8\">\n                    <label class=\"form-check-label\">\n                        <input class=\"form-check-input\" type=\"radio\">\n                        Hozz\u00e1f\u00e9r\u00e9s-szab\u00e1lyozott hivatkoz\u00e1s l\u00e9trehoz\u00e1sa az \u00e1llom\u00e1nyhoz\n                    <\/label>\n                <\/div>\n            <\/fieldset>\n            <div class=\"fp-saveas mb-3 row\">\n                <label class=\"col-form-label\">Ment\u00e9s mint<\/label>\n                <input class=\"form-control\" type=\"text\">\n            <\/div>\n            <div class=\"fp-setauthor mb-3 row\">\n                <label class=\"col-form-label\">Szerz\u0151<\/label>\n                <input class=\"form-control\" type=\"text\">\n            <\/div>\n            <div class=\"fp-setlicense mb-3 row\">\n                <div class=\"col-form-label form-control-label px-0 \">\n                    <label for=\"choose-license-6b0b1ff55064a6b0b1ff53e67b6\">\n                        V\u00e1lasszon enged\u00e9lyt\n                    <\/label>\n                    <a class=\"btn btn-link p-0 me-2 icon-no-margin help-icon\" role=\"button\"\n    data-bs-container=\"body\" data-bs-toggle=\"popover\"\n    data-bs-custom-class=\"help-popover\"\n    data-bs-placement=\"left\" data-bs-content=\"&lt;p class=&quot;mb-1&quot;&gt;\n    Az el\u00e9rhet\u0151 enged\u00e9lyekkel kapcsolatos tov\u00e1bbi inform\u00e1ci\u00f3k\u00e9rt k\u00f6vesse ezeket a hivatkoz\u00e1sokat:\n&lt;\/p&gt;\n&lt;ul&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/en.wikipedia.org\/wiki\/All_rights_reserved&quot; target=&quot;_blank&quot;&gt;Minden jog fenntartva&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/en.wikipedia.org\/wiki\/Public_domain&quot; target=&quot;_blank&quot;&gt;Nyilv\u00e1nos&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nd\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc-nd\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc-sa\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-sa\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n&lt;\/ul&gt; \"\n    data-bs-html=\"true\" tabindex=\"0\" aria-label=\"S\u00fag\u00f3\">\n  <i class=\"icon fa fa-circle-question text-info fa-fw \"  title=\"S\u00fag\u00f3 ehhez: V\u00e1lasszon enged\u00e9lyt\" role=\"img\" aria-label=\"S\u00fag\u00f3 ehhez: V\u00e1lasszon enged\u00e9lyt\"><\/i>\n<\/a>\n\n                <\/div>\n                <div >\n                    <select id=\"choose-license-6b0b1ff55064a6b0b1ff53e67b6\" class=\"form-control\"><\/select>\n                <\/div>\n            <\/div>\n            <div class=\"mb-3 row\">\n                <div class=\"fp-select-buttons\">\n                    <button class=\"fp-select-confirm btn-primary btn\">Az \u00e1llom\u00e1ny kiv\u00e1laszt\u00e1sa<\/button>\n                    <button class=\"fp-select-cancel btn-secondary btn\">M\u00e9gse<\/button>\n                <\/div>\n            <\/div>\n        <\/form>\n    <\/div>\n    <div class=\"fp-info clearfix\">\n        <hr>\n        <p class=\"fp-thumbnail\"><\/p>\n        <div class=\"fp-fileinfo\">\n            <div class=\"fp-datemodified\">Utols\u00f3 m\u00f3dos\u00edt\u00e1s<span class=\"fp-value\"><\/span><\/div>\n            <div class=\"fp-datecreated\">L\u00e9trehozva<span class=\"fp-value\"><\/span><\/div>\n            <div class=\"fp-size\">M\u00e9ret<span class=\"fp-value\"><\/span><\/div>\n            <div class=\"fp-license\">Enged\u00e9ly<span class=\"fp-value\"><\/span><\/div>\n            <div class=\"fp-author\">Szerz\u0151<span class=\"fp-value\"><\/span><\/div>\n            <div class=\"fp-dimensions\">M\u00e9retek<span class=\"fp-value\" dir=\"ltr\"><\/span><\/div>\n        <\/div>\n    <\/div>\n<\/div>","uploadform":"<div class=\"fp-upload-form\">\n    <div class=\"fp-content-center\">\n        <form enctype=\"multipart\/form-data\" method=\"POST\" class=\"form\">\n            <div class=\"fp-formset\">\n                <div class=\"fp-file mb-3\">\n                    <label>Mell\u00e9klet<\/label>\n                    <div class=\"px-3\">\n                        <input  type=\"file\"\/>\n                    <\/div>\n                <\/div>\n                <div class=\"fp-saveas mb-3\">\n                    <label>Ment\u00e9s mint<\/label>\n                    <input type=\"text\" class=\"form-control\"\/>\n                <\/div>\n                <div class=\"fp-setauthor mb-3\">\n                    <label>Szerz\u0151<\/label>\n                    <input type=\"text\" class=\"form-control\"\/>\n                <\/div>\n                <div class=\"fp-setlicense mb-3\">\n                    <div class=\"col-form-label form-control-label px-0 \">\n                        <label for=\"choose-license-6b0b1ff5508eb6b0b1ff53e67b7\">\n                            V\u00e1lasszon enged\u00e9lyt\n                        <\/label>\n                        <a class=\"btn btn-link p-0 me-2 icon-no-margin help-icon\" role=\"button\"\n    data-bs-container=\"body\" data-bs-toggle=\"popover\"\n    data-bs-custom-class=\"help-popover\"\n    data-bs-placement=\"left\" data-bs-content=\"&lt;p class=&quot;mb-1&quot;&gt;\n    Az el\u00e9rhet\u0151 enged\u00e9lyekkel kapcsolatos tov\u00e1bbi inform\u00e1ci\u00f3k\u00e9rt k\u00f6vesse ezeket a hivatkoz\u00e1sokat:\n&lt;\/p&gt;\n&lt;ul&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/en.wikipedia.org\/wiki\/All_rights_reserved&quot; target=&quot;_blank&quot;&gt;Minden jog fenntartva&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/en.wikipedia.org\/wiki\/Public_domain&quot; target=&quot;_blank&quot;&gt;Nyilv\u00e1nos&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nd\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc-nd\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc-sa\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-sa\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n&lt;\/ul&gt; \"\n    data-bs-html=\"true\" tabindex=\"0\" aria-label=\"S\u00fag\u00f3\">\n  <i class=\"icon fa fa-circle-question text-info fa-fw \"  title=\"S\u00fag\u00f3 ehhez: V\u00e1lasszon enged\u00e9lyt\" role=\"img\" aria-label=\"S\u00fag\u00f3 ehhez: V\u00e1lasszon enged\u00e9lyt\"><\/i>\n<\/a>\n\n                    <\/div>\n                    <div >\n                        <select id=\"choose-license-6b0b1ff5508eb6b0b1ff53e67b7\" class=\"form-control\"><\/select>\n                    <\/div>\n                <\/div>\n            <\/div>\n        <\/form>\n        <div class=\"mdl-align\">\n            <button class=\"fp-upload-btn btn-primary btn\">\u00c1llom\u00e1ny felt\u00f6lt\u00e9se<\/button>\n        <\/div>\n    <\/div>\n<\/div>","loading":"\n<div class=\"fp-content-loading\">\n    <div class=\"fp-content-center\">\n        <i class=\"icon fa fa-spinner fa-spin fa-sm fa-fw \" aria-hidden=\"true\" ><\/i>\n    <\/div>\n<\/div>","error":"\n<div class=\"fp-content-error\" ><div class=\"fp-error\"><\/div><\/div>","message":"\n<div class=\"file-picker fp-msg\" role=\"alertdialog\" aria-live=\"assertive\" aria-labelledby=\"fp-msg-labelledby\">\n    <p class=\"fp-msg-text\" id=\"fp-msg-labelledby\"><\/p>\n    <button class=\"fp-msg-butok btn-primary btn\">Rendben<\/button>\n<\/div>","processexistingfile":"<div class=\"file-picker fp-dlg\">\n    <p class=\"fp-dlg-text\"><\/p>\n    <div class=\"fp-dlg-buttons\">\n        <button class=\"fp-dlg-butoverwrite btn btn-primary mb-1\">Fel\u00fcl\u00edr\u00e1s<\/button>\n        <button class=\"fp-dlg-butrename btn btn-primary mb-1\"><\/button>\n        <button class=\"fp-dlg-butcancel btn btn-secondary mb-1\">M\u00e9gse<\/button>\n    <\/div>\n<\/div>","processexistingfilemultiple":"<div class=\"file-picker fp-dlg\">\n    <p class=\"fp-dlg-text\"><\/p>\n    <a class=\"fp-dlg-butoverwrite btn btn-primary\" href=\"#\">Fel\u00fcl\u00edr\u00e1s<\/a>\n    <a class=\"fp-dlg-butrename btn btn-primary\" href=\"#\"><\/a>\n    <a class=\"fp-dlg-butcancel btn btn-secondary\" href=\"#\">M\u00e9gse<\/a>\n    <br\/>\n    <a class=\"fp-dlg-butoverwriteall btn btn-primary\" href=\"#\">Az \u00f6sszes fel\u00fcl\u00edr\u00e1sa<\/a>\n    <a class=\"fp-dlg-butrenameall btn btn-primary\" href=\"#\">Az \u00f6sszes \u00e1tnevez\u00e9se<\/a>\n<\/div>","loginform":"<div class=\"fp-login-form\">\n    <div class=\"fp-content-center\">\n        <form class=\"form\">\n            <div class=\"fp-formset\">\n                <div class=\"fp-login-popup mb-3\">\n                    <div class=\"fp-popup\">\n                        <p class=\"mdl-align\">\n                            <button class=\"fp-login-popup-but btn-primary btn\">L\u00e9pjen be fi\u00f3kj\u00e1ba<\/button>\n                        <\/p>\n                    <\/div>\n                <\/div>\n                <div class=\"fp-login-textarea mb-3\">\n                    <textarea class=\"form-control\"><\/textarea>\n                <\/div>\n                <div class=\"fp-login-select mb-3\">\n                    <label class=\"form-control-label\"><\/label>\n                    <select class=\"form-select\"><\/select>\n                <\/div>\n                <div class=\"fp-login-input mb-3\">\n                    <label class=\"form-control-label\"><\/label>\n                    <input class=\"form-control\"\/>\n                <\/div>\n                <div class=\"fp-login-radiogroup mb-3\">\n                    <label class=\"form-control-label\"><\/label>\n                    <div class=\"fp-login-radio\"><input class=\"form-control\" \/> <label><\/label><\/div>\n                <\/div>\n                <div class=\"fp-login-checkbox mb-3 d-flex flex-wrap gap-1 align-items-center\">\n                    <label class=\"form-control-label\"><\/label>\n                    <input class=\"form-check-input\"\/>\n                <\/div>\n            <\/div>\n            <p class=\"mdl-align\"><button class=\"fp-login-submit btn-primary btn\">Lead\u00e1s<\/button><\/p>\n        <\/form>\n    <\/div>\n<\/div>"});  M.util.js_complete('random6b0b1ff53e67b8'); });  M.util.js_complete('random6b0b1ff53e67b8'); });
+ M.util.js_pending('random6b0b1ff53e67b10'); Y.on('domready', function() {  M.util.js_pending('random6b0b1ff53e67b10'); Y.use('form_filemanager', function(Y) { M.form_filemanager.set_templates(Y, {"iconfilename":"\n<div class=\"fp-file\">\n    <a href=\"#\" class=\"d-block aabtn\">\n    <div style=\"position:relative;\">\n        <div class=\"fp-thumbnail\"><\/div>\n        <div class=\"fp-reficons1\"><\/div>\n        <div class=\"fp-reficons2\"><\/div>\n    <\/div>\n    <div class=\"fp-filename-field\">\n        <div class=\"fp-filename text-truncate\"><\/div>\n    <\/div>\n    <\/a>\n    <a class=\"fp-contextmenu btn btn-icon btn-light border\" href=\"#\">\n        <span><i class=\"icon fa fa-ellipsis-vertical fa-fw \"  title=\"\u25b6\" role=\"img\" aria-label=\"\u25b6\"><\/i><\/span><\/a>\n<\/div>","listfilename":"\n<span class=\"fp-filename-icon\">\n    <a href=\"#\">\n    <span class=\"fp-icon\"><\/span>\n    <span class=\"fp-reficons1\"><\/span>\n    <span class=\"fp-reficons2\"><\/span>\n    <span class=\"fp-filename\"><\/span>\n    <\/a>\n    <a class=\"fp-contextmenu\" href=\"#\" onclick=\"return false;\"><i class=\"icon fa fa-ellipsis-vertical fa-fw \"  title=\"\u25b6\" role=\"img\" aria-label=\"\u25b6\"><\/i><\/a>\n<\/span>","mkdir":"\n<div class=\"filemanager fp-mkdir-dlg\" role=\"dialog\" aria-live=\"assertive\" aria-labelledby=\"fp-mkdir-dlg-title\">\n    <div class=\"fp-mkdir-dlg-text\">\n        <label id=\"fp-mkdir-dlg-title\">\u00daj mappa neve<\/label><br\/>\n        <input type=\"text\" class=\"form-control\"\/>\n    <\/div>\n    <button class=\"fp-dlg-butcreate btn-primary btn\">Mappa l\u00e9trehoz\u00e1sa<\/button>\n    <button class=\"fp-dlg-butcancel btn-cancel btn\">M\u00e9gse<\/button>\n<\/div>","message":"\n<div class=\"file-picker fp-msg\" role=\"alertdialog\" aria-live=\"assertive\" aria-labelledby=\"fp-msg-labelledby\">\n    <p class=\"fp-msg-text\" id=\"fp-msg-labelledby\"><\/p>\n    <button class=\"fp-msg-butok btn-primary btn\">Rendben<\/button>\n<\/div>","fileselectlayout":"<div class=\"filemanager fp-select\">\n    <div class=\"fp-select-loading\">\n        <i class=\"icon fa fa-spinner fa-spin fa-sm fa-fw \" aria-hidden=\"true\" ><\/i>\n    <\/div>\n    <form class=\"mform clearfix\">\n        <div class=\"mb-3 mx-0\">\n            <button class=\"fp-file-download btn btn-secondary\">Let\u00f6lt\u00e9s<\/button>\n            <button class=\"fp-file-delete btn btn-secondary\">T\u00f6rl\u00e9s<\/button>\n            <button class=\"fp-file-setmain btn btn-secondary\">F\u0151 \u00e1llom\u00e1ny be\u00e1ll\u00edt\u00e1sa<\/button>\n            <span class=\"fp-file-setmain-help\"><a class=\"btn btn-link p-0 me-2 icon-no-margin help-icon\" role=\"button\"\n    data-bs-container=\"body\" data-bs-toggle=\"popover\"\n    data-bs-custom-class=\"help-popover\"\n    data-bs-placement=\"right\" data-bs-content=\"&lt;div class=&quot;no-overflow&quot;&gt;&lt;p&gt;Ha a mapp\u00e1ban t\u00f6bb \u00e1llom\u00e1ny van, a megtekint\u0151 oldalon a f\u0151 \u00e1llom\u00e1ny jelenik meg, a t\u00f6bbi (k\u00e9p, vide\u00f3 stb.) be\u00e1gyaz\u00f3dik.&lt;\/p&gt;\n&lt;\/div&gt; \"\n    data-bs-html=\"true\" tabindex=\"0\" aria-label=\"S\u00fag\u00f3\">\n  <i class=\"icon fa fa-circle-question text-info fa-fw \"  title=\"S\u00fag\u00f3 ehhez: F\u0151 \u00e1llom\u00e1ny be\u00e1ll\u00edt\u00e1sa\" role=\"img\" aria-label=\"S\u00fag\u00f3 ehhez: F\u0151 \u00e1llom\u00e1ny be\u00e1ll\u00edt\u00e1sa\"><\/i>\n<\/a><\/span>\n            <button class=\"fp-file-zip btn btn-secondary\">T\u00f6m\u00f6r\u00edt\u00e9s<\/button>\n            <button class=\"fp-file-unzip btn btn-secondary\">Kicsomagol\u00e1s<\/button>\n        <\/div>\n\n                <div class=\"fp-saveas mb-3 row mx-0\">\n                    <label class=\"form-control-label col-4 px-0\">N\u00e9v<\/label>\n                    <div class=\"col-8 d-flex flex-wrap align-items-center\"><input class=\"form-control\" type=\"text\"\/><\/div>\n                <\/div>\n                <div class=\"fp-author mb-3 row mx-0\">\n                    <label class=\"form-control-label col-4 px-0\">Szerz\u0151<\/label>\n                    <div class=\"col-8 d-flex flex-wrap align-items-center\"><input class=\"form-control\" type=\"text\"\/><\/div>\n\n                <\/div>\n                <div class=\"fp-license mb-3 row mx-0\">\n                    <div class=\"col-form-label form-control-label px-0 col-4\">\n                        <label for=\"choose-license-6b0b1ff55168e6b0b1ff53e67b9\">\n                            V\u00e1lasszon enged\u00e9lyt\n                        <\/label>\n                        <a class=\"btn btn-link p-0 me-2 icon-no-margin help-icon\" role=\"button\"\n    data-bs-container=\"body\" data-bs-toggle=\"popover\"\n    data-bs-custom-class=\"help-popover\"\n    data-bs-placement=\"left\" data-bs-content=\"&lt;p class=&quot;mb-1&quot;&gt;\n    Az el\u00e9rhet\u0151 enged\u00e9lyekkel kapcsolatos tov\u00e1bbi inform\u00e1ci\u00f3k\u00e9rt k\u00f6vesse ezeket a hivatkoz\u00e1sokat:\n&lt;\/p&gt;\n&lt;ul&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/en.wikipedia.org\/wiki\/All_rights_reserved&quot; target=&quot;_blank&quot;&gt;Minden jog fenntartva&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/en.wikipedia.org\/wiki\/Public_domain&quot; target=&quot;_blank&quot;&gt;Nyilv\u00e1nos&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nd\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc-nd\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-nc-sa\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - Ne add el! - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n    &lt;li&gt;\n        &lt;a href=&quot;https:\/\/creativecommons.org\/licenses\/by-sa\/4.0\/&quot; target=&quot;_blank&quot;&gt;Creative Commons - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi&lt;\/a&gt;\n    &lt;\/li&gt;\n&lt;\/ul&gt; \"\n    data-bs-html=\"true\" tabindex=\"0\" aria-label=\"S\u00fag\u00f3\">\n  <i class=\"icon fa fa-circle-question text-info fa-fw \"  title=\"S\u00fag\u00f3 ehhez: V\u00e1lasszon enged\u00e9lyt\" role=\"img\" aria-label=\"S\u00fag\u00f3 ehhez: V\u00e1lasszon enged\u00e9lyt\"><\/i>\n<\/a>\n\n                    <\/div>\n                    <div class=\"col-8\">\n                        <select id=\"choose-license-6b0b1ff55168e6b0b1ff53e67b9\" class=\"form-control\"><\/select>\n                    <\/div>\n                <\/div>\n                <div class=\"fp-path mb-3 row mx-0\">\n                    <label class=\"form-control-label col-4 px-0\">\u00datvonal<\/label>\n                    <div class=\"col-8 d-flex flex-wrap align-items-center pe-0\">\n                        <select class=\"form-select form-control\"><\/select>\n                    <\/div>\n                <\/div>\n                <div class=\"fp-original mb-3 row mx-0\">\n                    <div class=\"form-control-label col-4 px-0\">Eredeti<\/div>\n                    <div class=\"col-8 d-flex flex-wrap align-items-center\">\n                        <span class=\"fp-originloading\"><i class=\"icon fa fa-spinner fa-spin fa-sm fa-fw \" aria-hidden=\"true\" ><\/i> Bet\u00f6lt\u00e9s...<\/span><span class=\"fp-value\"><\/span>\n                    <\/div>\n                <\/div>\n                <div class=\"fp-reflist mb-3 row mx-0\">\n                    <div class=\"form-control-label col-4 px-0\">Hivatkoz\u00e1sok<\/div>\n                    <div class=\"col-8 d-flex flex-wrap align-items-center\">\n                        <p class=\"fp-refcount\"><\/p>\n                        <span class=\"fp-reflistloading\"><i class=\"icon fa fa-spinner fa-spin fa-sm fa-fw \" aria-hidden=\"true\" ><\/i> Bet\u00f6lt\u00e9s...<\/span>\n                        <ul class=\"fp-value\"><\/ul>\n                    <\/div>\n                <\/div>\n        <div class=\"fp-select-buttons mb-3\">\n            <button class=\"fp-file-update btn-primary btn\">Friss\u00edt\u00e9s<\/button>\n            <button class=\"fp-file-cancel btn-secondary btn\">M\u00e9gse<\/button>\n        <\/div>\n    <\/form>\n    <div class=\"fp-info clearfix\">\n        <hr>\n        <p class=\"fp-thumbnail\"><\/p>\n        <div class=\"fp-fileinfo\">\n            <div class=\"fp-datemodified\">Utols\u00f3 m\u00f3dos\u00edt\u00e1s <span class=\"fp-value\"><\/span><\/div>\n            <div class=\"fp-datecreated\">L\u00e9trehozva <span class=\"fp-value\"><\/span><\/div>\n            <div class=\"fp-size\">M\u00e9ret <span class=\"fp-value\"><\/span><\/div>\n            <div class=\"fp-dimensions\">M\u00e9retek <span class=\"fp-value\"><\/span><\/div>\n        <\/div>\n    <\/div>\n<\/div>","confirmdialog":"<div class=\"filemanager fp-dlg\">\n    <p class=\"fp-dlg-text\"><\/p>\n    <button class=\"fp-dlg-butconfirm btn-primary btn\">Rendben<\/button>\n    <button class=\"fp-dlg-butcancel btn-secondary btn\">M\u00e9gse<\/button>\n<\/div>"});  M.util.js_complete('random6b0b1ff53e67b10'); });  M.util.js_complete('random6b0b1ff53e67b10'); });
+ M.util.js_pending('random6b0b1ff53e67b11'); Y.on('domready', function() {  M.util.js_pending('random6b0b1ff53e67b11'); Y.use('form_filemanager', function(Y) { M.form_filemanager.init(Y, {"path":[{"name":"\u00c1llom\u00e1nyok","path":"\/"}],"itemid":212156779,"list":[],"filecount":0,"mainfile":null,"maxfiles":"1","context":{"id":1119169,"contextlevel":70,"instanceid":"650272","path":"\/1\/292953\/1008347\/1119169","depth":"4","locked":false},"return_types":10,"accepted_types":[".zip"],"maxbytes":"1048576","areamaxbytes":-1,"subdirs":0,"client_id":"6b0b1ff54d3b9","author":"Brekovszki M\u00e1rk (DJVYF6)","licenses":{"unknown":{"id":"1","shortname":"unknown","fullname":"Nincs megadva enged\u00e9ly","source":"","enabled":"1","version":"2010033100","custom":"0","sortorder":"1"},"allrightsreserved":{"id":"2","shortname":"allrightsreserved","fullname":"Minden jog fenntartva","source":"https:\/\/en.wikipedia.org\/wiki\/All_rights_reserved","enabled":"1","version":"2010033100","custom":"0","sortorder":"2"},"public":{"id":"3","shortname":"public","fullname":"Nyilv\u00e1nos","source":"https:\/\/en.wikipedia.org\/wiki\/Public_domain","enabled":"1","version":"2010033100","custom":"0","sortorder":"3"},"cc":{"id":"4","shortname":"cc","fullname":"Creative Commons - 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"4"},"cc-nd":{"id":"5","shortname":"cc-nd","fullname":"Creative Commons - Ne v\u00e1ltoztasd! 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nd\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"5"},"cc-nc-nd":{"id":"6","shortname":"cc-nc-nd","fullname":"Creative Commons - Ne add el! - Ne v\u00e1ltoztasd! 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"6"},"cc-nc":{"id":"7","shortname":"cc-nc","fullname":"Creative Commons - Ne add el! 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"7"},"cc-nc-sa":{"id":"8","shortname":"cc-nc-sa","fullname":"Creative Commons - Ne add el! - \u00cdgy add tov\u00e1bb 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc-sa\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"8"},"cc-sa":{"id":"9","shortname":"cc-sa","fullname":"Creative Commons - \u00cdgy add tov\u00e1bb 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-sa\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"9"},"cc-4.0":{"id":"10","shortname":"cc-4.0","fullname":"Creative Commons - 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"10"},"cc-nd-4.0":{"id":"12","shortname":"cc-nd-4.0","fullname":"Creative Commons - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nd\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"11"},"cc-nc-nd-4.0":{"id":"13","shortname":"cc-nc-nd-4.0","fullname":"Creative Commons - Ne add el! - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc-nd\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"12"},"cc-nc-4.0":{"id":"11","shortname":"cc-nc-4.0","fullname":"Creative Commons - Ne add el! 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"13"},"cc-nc-sa-4.0":{"id":"14","shortname":"cc-nc-sa-4.0","fullname":"Creative Commons - Ne add el! - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc-sa\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"14"},"cc-sa-4.0":{"id":"15","shortname":"cc-sa-4.0","fullname":"Creative Commons - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-sa\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"15"}},"defaultlicense":"unknown","userprefs":{"recentviewmode":""},"filepicker":{"defaultlicense":"unknown","licenses":{"unknown":{"id":"1","shortname":"unknown","fullname":"Nincs megadva enged\u00e9ly","source":"","enabled":"1","version":"2010033100","custom":"0","sortorder":"1"},"allrightsreserved":{"id":"2","shortname":"allrightsreserved","fullname":"Minden jog fenntartva","source":"https:\/\/en.wikipedia.org\/wiki\/All_rights_reserved","enabled":"1","version":"2010033100","custom":"0","sortorder":"2"},"public":{"id":"3","shortname":"public","fullname":"Nyilv\u00e1nos","source":"https:\/\/en.wikipedia.org\/wiki\/Public_domain","enabled":"1","version":"2010033100","custom":"0","sortorder":"3"},"cc":{"id":"4","shortname":"cc","fullname":"Creative Commons - 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"4"},"cc-nd":{"id":"5","shortname":"cc-nd","fullname":"Creative Commons - Ne v\u00e1ltoztasd! 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nd\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"5"},"cc-nc-nd":{"id":"6","shortname":"cc-nc-nd","fullname":"Creative Commons - Ne add el! - Ne v\u00e1ltoztasd! 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"6"},"cc-nc":{"id":"7","shortname":"cc-nc","fullname":"Creative Commons - Ne add el! 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"7"},"cc-nc-sa":{"id":"8","shortname":"cc-nc-sa","fullname":"Creative Commons - Ne add el! - \u00cdgy add tov\u00e1bb 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc-sa\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"8"},"cc-sa":{"id":"9","shortname":"cc-sa","fullname":"Creative Commons - \u00cdgy add tov\u00e1bb 3.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-sa\/3.0\/","enabled":"0","version":"2010033100","custom":"0","sortorder":"9"},"cc-4.0":{"id":"10","shortname":"cc-4.0","fullname":"Creative Commons - 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"10"},"cc-nd-4.0":{"id":"12","shortname":"cc-nd-4.0","fullname":"Creative Commons - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nd\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"11"},"cc-nc-nd-4.0":{"id":"13","shortname":"cc-nc-nd-4.0","fullname":"Creative Commons - Ne add el! - Ne v\u00e1ltoztasd! 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc-nd\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"12"},"cc-nc-4.0":{"id":"11","shortname":"cc-nc-4.0","fullname":"Creative Commons - Ne add el! 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"13"},"cc-nc-sa-4.0":{"id":"14","shortname":"cc-nc-sa-4.0","fullname":"Creative Commons - Ne add el! - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-nc-sa\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"14"},"cc-sa-4.0":{"id":"15","shortname":"cc-sa-4.0","fullname":"Creative Commons - \u00cdgy add tov\u00e1bb 4.0 Nemzetk\u00f6zi","source":"https:\/\/creativecommons.org\/licenses\/by-sa\/4.0\/","enabled":"1","version":"2022120100","custom":"0","sortorder":"15"}},"author":"Brekovszki M\u00e1rk (DJVYF6)","repositories":{"5":{"id":"5","name":"\u00c1llom\u00e1ny felt\u00f6lt\u00e9se","type":"upload","icon":"https:\/\/moodle.elte.hu\/theme\/image.php\/boost_union\/repository_upload\/1795460975\/icon","supported_types":[],"return_types":2,"defaultreturntype":2,"sortorder":1},"4":{"id":"4","name":"Mostan\u00e1ban haszn\u00e1lt \u00e1llom\u00e1nyok","type":"recent","icon":"https:\/\/moodle.elte.hu\/theme\/image.php\/boost_union\/repository_recent\/1795460975\/icon","supported_types":[],"return_types":2,"defaultreturntype":2,"sortorder":2},"8":{"id":"8","name":"Wikimedia","type":"wikimedia","icon":"https:\/\/moodle.elte.hu\/theme\/image.php\/boost_union\/repository_wikimedia\/1795460975\/icon","supported_types":[],"return_types":3,"defaultreturntype":2,"sortorder":8}},"externallink":true,"rememberuserlicensepref":true,"userprefs":{"recentrepository":"","recentlicense":"","recentviewmode":""},"accepted_types":[".zip"],"return_types":10}});  M.util.js_complete('random6b0b1ff53e67b11'); });  M.util.js_complete('random6b0b1ff53e67b11'); });
+ M.util.js_pending('random6b0b1ff53e67b12'); Y.on('domready', function() { M.util.js_complete("init");  M.util.js_complete('random6b0b1ff53e67b12'); });
+})();
+//]]>
+</script>
+
+                </div>
+        
+            <div class="footer-content-debugging footer-dark bg-dark text-light">
+                <div class="container-fluid footer-dark-inner">
+                    
+                </div>
+            </div>
+        
+        </footer>
+        
+            <div id="footnote" class="py-3">
+                <div class="container-fluid px-0">
+                    <p>© 2026 Eötvös Loránd University. All rights reserved.</p>
+                </div>
+                    <div class="container-fluid px-0 d-flex flex-wrap mt-1">
+                            <span class="theme_boost_union_footnote_link theme_boost_union_footnote_aboutuslink">
+                                <a href="https://moodle.elte.hu/theme/boost_union/pages/aboutus.php">Felhasználási feltételek</a>
+                            </span>
+                            <span class="theme_boost_union_footnote_link theme_boost_union_footnote_contactlink">
+                                <a href="https://moodle.elte.hu/theme/boost_union/pages/contact.php">Ügyfélszolgálat</a>
+                            </span>
+                            <span class="theme_boost_union_footnote_link theme_boost_union_footnote_helplink">
+                                <a href="https://moodle.elte.hu/theme/boost_union/pages/help.php">Moodle átállás</a>
+                            </span>
+                            <span class="theme_boost_union_footnote_link theme_boost_union_footnote_page1link">
+                                <a href="https://moodle.elte.hu/theme/boost_union/pages/page1.php">Terms Of Use</a>
+                            </span>
+                            <span class="theme_boost_union_footnote_link theme_boost_union_footnote_page2link">
+                                <a href="https://moodle.elte.hu/theme/boost_union/pages/page2.php">Help</a>
+                            </span>
+                    </div>
+            </div>
+    </div>
+    
+</div>
+
+
+</body></html>
