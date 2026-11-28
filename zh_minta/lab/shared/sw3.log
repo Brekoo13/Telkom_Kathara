@@ -1,0 +1,20 @@
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "boot", "t": "2026-11-28T14:00:27"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "state": {"dhclient": false, "ifaces": {"br0": {"addrs": [], "dynamic": [], "master": null, "up": true}, "eth0": {"addrs": [], "dynamic": [], "master": "br0", "up": true}, "eth1": {"addrs": [], "dynamic": [], "master": "br0", "up": true}, "eth2": {"addrs": [], "dynamic": [], "master": "br0", "up": true}}, "ip_forward": "1", "iptables": {"nat": [":PREROUTING ACCEPT", ":INPUT ACCEPT", ":OUTPUT ACCEPT", ":POSTROUTING ACCEPT"]}, "kea": {"conf": "ec5e9d33e84f66b8368e25635122231ee0743199", "conf_is_boot": true, "conf_ok": true, "loaded": null, "pid": "", "running": false}, "lease": null, "routes": []}, "t": "2026-11-28T14:17:01"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "file", "hash": "ec5e9d33e84f66b8368e25635122231ee0743199", "image_default": true, "path": "/etc/kea/kea-dhcp4.conf", "t": "2026-11-28T14:17:01"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T14:27:05"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T14:32:38"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T14:36:44"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T14:39:59"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T14:43:00"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T14:48:32"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T14:52:20"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T14:59:28"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T15:03:43"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T15:29:24"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T15:35:43"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T15:40:41"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T15:47:19"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T15:56:51"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T16:03:35"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T16:05:04"}
+{"boot": "e2b3090a-7c01-4008-ae18-d5109cee603d", "ev": "check", "hash": "52ab40acc4ffb801b7a0d3bd37672b8239fd44e1", "t": "2026-11-28T16:10:05"}

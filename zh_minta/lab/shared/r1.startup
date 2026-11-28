@@ -1,0 +1,7 @@
+ip address add 172.23.49.254/24 dev eth0
+ip address add 218.112.156.2/24 dev eth1
+ip route add 172.23.110.0/24 via 218.112.156.1
+ip route add 172.23.200.0/24 via 218.112.156.1
+ip route add 64.122.52.0/24 via 218.112.156.1
+ip route add 98.208.131.0/24 via 218.112.156.1
+iptables -A PREROUTING -t nat -i eth1 -d 218.112.156.2 -p tcp --dport 80 -j DNAT --to-destination 172.23.49.100:80

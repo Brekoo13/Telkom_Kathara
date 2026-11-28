@@ -1,0 +1,2 @@
+echo "<html><i>Hello World!</i> This is a sample public website.</html>" > /var/www/html/index.html
+systemctl start apache2

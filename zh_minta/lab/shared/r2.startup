@@ -1,0 +1,10 @@
+ip address add 218.112.156.1/24 dev eth1
+ip address add 98.208.131.2/24 dev eth2
+ip address add 172.23.110.254/24 dev eth0
+ip route add 64.122.52.0/24 via 98.208.131.1
+ip route add 172.23.200.0/24 via 98.208.131.1
+ip route add 172.23.49.0/24 via 218.112.156.2
+iptables -t nat -A POSTROUTING -s 172.23.110.0/24 -o eth1 -j MASQUERADE
+iptables -I FORWARD -t filter -p icmp --icmp-type echo-reply -s 172.23.200.101 -j DROP
+iptables -I FORWARD -t filter -p icmp --icmp-type echo-reply -s 172.23.200.102 -j DROP
+iptables -I FORWARD -t filter -p icmp --icmp-type echo-reply -s 172.23.200.1 -j DROP

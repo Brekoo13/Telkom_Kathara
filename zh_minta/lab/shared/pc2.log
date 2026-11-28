@@ -1,0 +1,35 @@
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "boot", "t": "2026-11-28T14:00:27"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "session", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "shell": "45", "state": {"dhclient": false, "ifaces": {"eth0": {"addrs": [], "dynamic": [], "master": null, "up": true}}, "ip_forward": "1", "iptables": {"nat": [":PREROUTING ACCEPT", ":INPUT ACCEPT", ":OUTPUT ACCEPT", ":POSTROUTING ACCEPT"]}, "kea": {"conf": "ec5e9d33e84f66b8368e25635122231ee0743199", "conf_is_boot": true, "conf_ok": true, "loaded": null, "pid": "", "running": false}, "lease": null, "routes": []}, "t": "2026-11-28T14:05:13"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "file", "hash": "ec5e9d33e84f66b8368e25635122231ee0743199", "image_default": true, "path": "/etc/kea/kea-dhcp4.conf", "t": "2026-11-28T14:05:13"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:17:01"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:27:05"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:32:38"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:36:44"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:39:59"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:43:00"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:48:32"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:52:20"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T14:59:28"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T15:03:43"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T15:29:24"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "session", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "shell": "251", "t": "2026-11-28T15:35:12"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "cmd": "dhclient eth0", "ev": "cmd", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "rc": 130, "shell": "251", "t": "2026-11-28T15:35:24"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T15:35:43"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "session", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "shell": "302", "t": "2026-11-28T15:40:14"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "cmd": "ip -br addr", "ev": "cmd", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "rc": 0, "shell": "302", "t": "2026-11-28T15:40:16"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "cmd": "dhclient -v", "ev": "cmd", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "rc": 130, "shell": "302", "t": "2026-11-28T15:40:25"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T15:40:41"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "t": "2026-11-28T15:47:19"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "session", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "shell": "378", "t": "2026-11-28T15:52:43"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "cmd": "dhclient -v", "ev": "cmd", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "rc": 130, "shell": "378", "t": "2026-11-28T15:53:32"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "session", "hash": "6e508ab8751fc170057b751a71a0915cba0ad219", "shell": "412", "t": "2026-11-28T15:56:06"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "lease", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "reason": "BOUND", "state": {"dhclient": true, "ifaces": {"eth0": {"addrs": ["172.23.200.101/24"], "dynamic": ["172.23.200.101/24"], "master": null, "up": true}}, "ip_forward": "1", "iptables": {"nat": [":PREROUTING ACCEPT", ":INPUT ACCEPT", ":OUTPUT ACCEPT", ":POSTROUTING ACCEPT"]}, "kea": {"conf": "ec5e9d33e84f66b8368e25635122231ee0743199", "conf_is_boot": true, "conf_ok": true, "loaded": null, "pid": "", "running": false}, "lease": {"address": "172.23.200.101", "interface": "eth0", "lease-time": "1800", "routers": "172.23.200.1", "server": "172.23.200.1", "subnet-mask": "255.255.255.0"}, "routes": [{"dev": "eth0", "dst": "default", "gateway": "172.23.200.1"}, {"dev": "eth0", "dst": "172.23.200.0/24", "protocol": "kernel", "scope": "link"}]}, "t": "2026-11-28T15:56:16"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "cmd": "dhclient -v", "ev": "cmd", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "rc": 0, "shell": "412", "t": "2026-11-28T15:56:16"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "cmd": "ip -br addr", "ev": "cmd", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "rc": 0, "shell": "412", "t": "2026-11-28T15:56:28"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "t": "2026-11-28T15:56:51"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "t": "2026-11-28T16:03:35"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "t": "2026-11-28T16:05:04"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "check", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "t": "2026-11-28T16:10:05"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "lease", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "reason": "RENEW", "t": "2026-11-28T16:22:40"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "lease", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "reason": "RENEW", "t": "2026-11-28T16:48:56"}
+{"boot": "c9efdf99-a9a4-4e89-8651-6f7ecddac89d", "ev": "lease", "hash": "bda0d295b9eeda1cf2ba4a4bd87ea46730110112", "reason": "RENEW", "t": "2026-11-28T17:15:23"}

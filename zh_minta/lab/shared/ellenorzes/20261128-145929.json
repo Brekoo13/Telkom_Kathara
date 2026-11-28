@@ -1,0 +1,134 @@
+{
+ "version": "minta",
+ "SZ_HASH": "ZF49zydLb93S",
+ "time": "2026-11-28 14:59:29",
+ "total": 11.0,
+ "categories": {
+  "ip": [
+   11,
+   11,
+   "TA9LHPDVaPhC"
+  ],
+  "dhcp": [
+   0,
+   9,
+   null
+  ],
+  "default": [
+   2,
+   2,
+   "RkeHPFV1vDtr"
+  ],
+  "static": [
+   15,
+   15,
+   "4TNIdqxFefdr"
+  ],
+  "fw": [
+   0,
+   3,
+   null
+  ],
+  "nat": [
+   0,
+   2,
+   null
+  ],
+  "dnat": [
+   0,
+   1,
+   null
+  ]
+ },
+ "logs": {
+  "pc1.log": [
+   1992,
+   "a41b650cd807db3dd02954d0b4e896552e29c683e270142eae4926e58dceedba"
+  ],
+  "pc1.startup": [
+   0,
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "pc2.log": [
+   2153,
+   "20a7fd61edf9d67fc58b82fe3d08dd076656b3972b3131cef15dd095dccd5f79"
+  ],
+  "pc2.startup": [
+   0,
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "pc3.log": [
+   3815,
+   "57c553ba1fcd2cd7a4e30add14e00b34e9666a5c5957dbcb614b1096a37cb24d"
+  ],
+  "pc3.startup": [
+   79,
+   "8df6a7c48058015f56d4204635fba222f8921df0508a835b1caf2d2c9b8989b8"
+  ],
+  "pc4.log": [
+   4196,
+   "3d267f4b580d710893352b8de360ce70d96f1a707a9f9d686d727928efea86bc"
+  ],
+  "pc4.startup": [
+   82,
+   "15219fefb65ed2287b9eacaf6d3e68efb4d713934011c9c1ea603807ad3d164e"
+  ],
+  "r1.log": [
+   8325,
+   "90ed7bcafba3c8d91fec4fdd4545a9c7a6b7c58e82af98a5e9e437dbf354dcdb"
+  ],
+  "r1.startup": [
+   269,
+   "7bcbcf4c4836cf9d5934b909672df1ae84a54291a776946c6d258134a611a938"
+  ],
+  "r2.log": [
+   8892,
+   "3e1657dde3b0b45f5b2b3b3584ecf000c7d31fc7a50ac4d8dd62042afdc29aaf"
+  ],
+  "r2.startup": [
+   260,
+   "1f6a48bf4a1fc1d00073a061b65155354dc3ec9c0e06b7880f81e27cde1c7952"
+  ],
+  "r3.log": [
+   8446,
+   "88e5b8c9004b00a965eed4997cc10fb6852e0b87c3ac60d36b0839a34a30c288"
+  ],
+  "r3.startup": [
+   262,
+   "2226b4f03eab7c6bde75b16770058825a746b444501c407fe1426cb7165e204d"
+  ],
+  "r4.log": [
+   13300,
+   "2fd9f9972c6f474ba7870117890eb790fa1e3e4a2b71bd2337f03530d7b23cf1"
+  ],
+  "r4.startup": [
+   467,
+   "e96f5a3f2fa5bb1f98b78946d5bbee2a7f93fde10e8abea79816580bc9e5bdc1"
+  ],
+  "sw1.log": [
+   2192,
+   "a86dc04f09db7bf7c6a561b5adc41532760a29058f35f8e98fa2bcc9b072643c"
+  ],
+  "sw1.startup": [
+   0,
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "sw2.log": [
+   2192,
+   "85e476a7203550428f9671ba6b8d7cb3f930c67362938d2775ca78cedd20d34b"
+  ],
+  "sw2.startup": [
+   0,
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "sw3.log": [
+   2192,
+   "55d73a76710c3eba954c9ecf5dbb3b07dd0b2541ea49a1516f0d404208a16ad2"
+  ],
+  "sw3.startup": [
+   0,
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ]
+ },
+ "sig": "b448ef984ee82a73f8da45d531a8bd3979df5f64ee0f24251bd914ddd87f43d3"
+}

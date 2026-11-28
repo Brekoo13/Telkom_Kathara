@@ -1,0 +1,6 @@
+dhclient eth0
+ip -br addr
+dhclient -v
+dhclient -v
+dhclient -v
+ip -br addr

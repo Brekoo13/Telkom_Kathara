@@ -1,0 +1,271 @@
+# ZH recorder: runs on every device at lstart.
+# Logs every command typed into a terminal of the device, and the device state after it,
+# into lab/shared/<device>.log (and the plain command history into lab/shared/<device>.startup).
+# The checker grades from these files. Do not edit or delete lab/shared.
+mkdir -p /var/tmp/zh
+cat /proc/sys/kernel/random/uuid > /var/tmp/zh/boot
+touch "/shared/$(hostname).startup" "/shared/$(hostname).log"
+chmod 666 "/shared/$(hostname).startup" "/shared/$(hostname).log"
+
+cat > /usr/local/bin/zh_rec <<'PYEOF'
+#!/usr/bin/env python3
+# zh_rec boot | prompt <rc> <shell pid> <`history 1`> | lease | check | snapshot
+import fcntl, hashlib, json, os, re, socket, subprocess, sys, time
+
+DEV = socket.gethostname()
+LOG = '/shared/%s.log' % DEV
+VAR = '/var/tmp/zh/'
+KEA_CONF = '/etc/kea/kea-dhcp4.conf'
+LANG = 'hu'                                      # package.py writes 'en' into the English packages
+MSG = {'hu': ('[ZH] A DHCP-konfiguracio elmentve. A futo szerver csak ujrainditas utan hasznalja: '
+              'systemctl restart kea-dhcp4-server', '[ZH] A kea hibat talalt a %s fajlban: %s'),
+       'en': ('[midterm] DHCP configuration saved. A running server uses it only after: '
+              'systemctl restart kea-dhcp4-server', '[midterm] kea found an error in %s: %s')}
+
+
+def run(cmd, timeout=5):
+    try:
+        p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        return p.returncode, p.stdout, p.stderr
+    except Exception as e:
+        return -1, '', str(e)
+
+
+def rd(name, default=''):
+    try:
+        with open(VAR + name) as f:
+            return f.read()
+    except OSError:
+        return default
+
+
+def wr(name, text):
+    with open(VAR + name, 'w') as f:
+        f.write(text)
+
+
+def sha(text):
+    return hashlib.sha1(text.encode('utf-8', 'surrogateescape')).hexdigest()
+
+
+def append(entry):
+    entry['t'] = time.strftime('%Y-%m-%dT%H:%M:%S')
+    entry['boot'] = rd('boot').strip()
+    line = json.dumps(entry, ensure_ascii=False, sort_keys=True) + '\n'
+    fd = os.open(LOG, os.O_WRONLY | os.O_APPEND | os.O_CREAT, 0o666)
+    try:
+        fcntl.flock(fd, fcntl.LOCK_EX)
+        os.write(fd, line.encode('utf-8', 'surrogateescape'))
+    finally:
+        os.close(fd)
+    try:
+        os.chmod(LOG, 0o666)
+    except OSError:
+        pass
+
+
+def interfaces():
+    out = {}
+    try:
+        data = json.loads(run(['ip', '-j', 'addr'])[1] or '[]')
+    except ValueError:
+        data = []
+    for i in data:
+        name = i.get('ifname')
+        if not name or name == 'lo':
+            continue
+        out[name] = {
+            'up': 'UP' in i.get('flags', []),
+            'master': i.get('master'),
+            'addrs': ['%s/%s' % (a['local'], a['prefixlen'])
+                      for a in i.get('addr_info', []) if a.get('family') == 'inet'],
+            'dynamic': ['%s/%s' % (a['local'], a['prefixlen'])
+                        for a in i.get('addr_info', []) if a.get('family') == 'inet' and a.get('dynamic')],
+        }
+    return out
+
+
+def routes():
+    out = []
+    try:
+        data = json.loads(run(['ip', '-j', '-4', 'route', 'show', 'table', 'all'])[1] or '[]')
+    except ValueError:
+        data = []
+    for r in data:
+        if r.get('table') == 'local':
+            continue
+        out.append({k: r[k] for k in ('type', 'dst', 'gateway', 'dev', 'protocol', 'scope', 'metric', 'table')
+                    if k in r})
+    return out
+
+
+def iptables():
+    out = {}
+    table = None
+    for line in run(['iptables-save'])[1].splitlines():
+        if line.startswith('#') or 'DOCKER_' in line or line == 'COMMIT':
+            continue
+        if line.startswith('*'):
+            table = line[1:]
+            out[table] = []
+        elif table:
+            out[table].append(re.sub(r' \[\d+:\d+\]$', '', line))
+    return out
+
+
+def pids(name):
+    return sorted(run(['pgrep', '-x', name])[1].split())
+
+
+pending = []                                     # file entries: logged after the command that caused them
+
+
+def kea():
+    # the config file: its hash goes into the state, its text into a 'file' entry when it changes
+    try:
+        with open(KEA_CONF, encoding='utf-8', errors='surrogateescape') as f:
+            text = f.read()
+    except OSError:
+        text = None
+    h = sha(text) if text is not None else None
+    msgs = []
+    if rd('kea_conf_boot', None) is None:          # first look after boot: the image's own config
+        wr('kea_conf_boot', h or '')
+        wr('kea_conf', h or '')
+        wr('kea_ok', '1')
+        pending.append({'ev': 'file', 'path': KEA_CONF, 'hash': h, 'image_default': True})
+    elif h != (rd('kea_conf') or None):
+        wr('kea_conf', h or '')
+        if text is None:
+            wr('kea_ok', '0')
+            pending.append({'ev': 'file', 'path': KEA_CONF, 'hash': None, 'text': None})
+        else:
+            rc, out, err = run(['kea-dhcp4', '-t', KEA_CONF], timeout=10)
+            lines = (out + err).strip().splitlines() or ['']
+            errs = [x for x in lines if 'rror' in x or 'failed' in x]
+            last = (errs or lines)[-1]
+            wr('kea_ok', '1' if rc == 0 else '0')
+            pending.append({'ev': 'file', 'path': KEA_CONF, 'hash': h, 'text': text, 'check_rc': rc, 'check': last})
+            if rc == 0:
+                msgs.append(MSG[LANG][0])
+            else:
+                msgs.append(MSG[LANG][1] % (KEA_CONF, last))
+    # the server process: when it (re)starts, the config of that moment is the one it loaded
+    p = pids('kea-dhcp4')
+    if ' '.join(p) != rd('kea_pid'):
+        wr('kea_pid', ' '.join(p))
+        wr('kea_loaded', h if p else '')
+    return {'conf': h, 'conf_ok': rd('kea_ok') == '1', 'conf_is_boot': h == rd('kea_conf_boot'),
+            'running': bool(p), 'pid': ' '.join(p), 'loaded': rd('kea_loaded') or None}, msgs
+
+
+def state():
+    k, msgs = kea()
+    try:
+        lease = json.loads(rd('lease', 'null'))
+    except ValueError:
+        lease = None
+    return {
+        'ifaces': interfaces(),
+        'routes': routes(),
+        'iptables': iptables(),
+        'ip_forward': open('/proc/sys/net/ipv4/ip_forward').read().strip(),
+        'kea': k,
+        'dhclient': bool(pids('dhclient')),
+        'lease': lease,
+    }, msgs
+
+
+def record(entry, quiet=False):
+    s, msgs = state()
+    h = sha(json.dumps(s, sort_keys=True))
+    entry['hash'] = h
+    if h != rd('state_hash'):
+        entry['state'] = s
+        wr('state_hash', h)
+    append(entry)
+    for p in pending:
+        append(p)
+    del pending[:]
+    for m in msgs if not quiet else []:
+        print(m)
+
+
+def main():
+    a = sys.argv[1:]
+    if not a:
+        return
+    if a[0] == 'boot':
+        append({'ev': 'boot'})
+    elif a[0] == 'prompt' and len(a) >= 4:
+        rc, shell, hist = a[1], a[2], a[3]
+        m = re.match(r'\s*(\d+)\*?\s+(.*)', hist, re.S)
+        num = m.group(1) if m else ''
+        key = 'shell_%s' % shell
+        last = rd(key, None)
+        wr(key, num)
+        if last is None:                         # a new terminal: its first prompt
+            record({'ev': 'session', 'shell': shell})
+        elif num != last and m:                  # a new command (not an empty Enter)
+            record({'ev': 'cmd', 'shell': shell, 'cmd': m.group(2), 'rc': int(rc) if rc.isdigit() else rc})
+    elif a[0] == 'lease':
+        e = os.environ
+        reason = e.get('reason', '')
+        if reason in ('BOUND', 'RENEW', 'REBIND', 'REBOOT'):
+            wr('lease', json.dumps({'interface': e.get('interface'), 'address': e.get('new_ip_address'),
+                                    'subnet-mask': e.get('new_subnet_mask'), 'routers': e.get('new_routers'),
+                                    'lease-time': e.get('new_dhcp_lease_time'),
+                                    'server': e.get('new_dhcp_server_identifier')}))
+        elif reason in ('RELEASE', 'STOP'):
+            # dhclient -r / -x (Péter's rule). Every dhclient typed keeps running as its own instance: only the
+            # instance that holds the recorded lease may delete it (dhclient-script also flushes only old_ip_address)
+            try:
+                held = (json.loads(rd('lease', 'null')) or {}).get('address')
+            except ValueError:
+                held = None
+            if held and held == e.get('old_ip_address'):
+                wr('lease', 'null')
+        elif reason not in ('EXPIRE', 'FAIL', 'TIMEOUT'):
+            return
+        # EXPIRE/FAIL/TIMEOUT: logged for the timeline, the lease stays. A FAIL can come from another instance that
+        # never got a lease while this device has one (János, 2026-11-24): it must not delete the lease.
+        record({'ev': 'lease', 'reason': reason})
+    elif a[0] == 'check':                        # tests.py check: the current state, typed in a terminal or not
+        record({'ev': 'check'}, quiet=True)
+        print(rd('boot').strip())
+    elif a[0] == 'snapshot':
+        s, _ = state()
+        for p in pending:
+            append(p)
+        print(json.dumps({'dev': DEV, 'boot': rd('boot').strip(), 't': time.strftime('%Y-%m-%dT%H:%M:%S'),
+                          'state': s}, sort_keys=True))
+
+
+try:
+    main()
+except Exception as ex:                          # never break the student's shell
+    try:
+        append({'ev': 'error', 'error': repr(ex)})
+    except Exception:
+        pass
+PYEOF
+chmod 755 /usr/local/bin/zh_rec
+zh_rec boot
+
+# dhclient: report every lease change to the recorder
+mkdir -p /etc/dhcp/dhclient-exit-hooks.d
+cat > /etc/dhcp/dhclient-exit-hooks.d/zh_lease <<'EOF'
+/usr/local/bin/zh_rec lease
+EOF
+
+cat >> /root/.bashrc <<'EOF'
+# ZH: record the plain history and every command with the device state after it
+export HISTCONTROL=
+unset HISTIGNORE
+__zh_prompt() {
+  local rc=$?
+  history -a "/shared/$(hostname).startup"
+  /usr/local/bin/zh_rec prompt "$rc" "$$" "$(HISTTIMEFORMAT= history 1)"
+}
+PROMPT_COMMAND="__zh_prompt${PROMPT_COMMAND:+;$PROMPT_COMMAND}"
+EOF
